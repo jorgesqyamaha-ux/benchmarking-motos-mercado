@@ -56,6 +56,7 @@ Bajaj,Otras marcas,Street,Pulsar N 250,249
 Bajaj,Otras marcas,Street,Pulsar N 250 FI,249
 Bajaj,Otras marcas,Street,Pulsar NS 160,160
 Bajaj,Otras marcas,Street,Pulsar NS 200,199
+Bajaj,Otras marcas,Street,Pulsar NS 200 FI ABS,199
 Bajaj,Otras marcas,Street,PULSAR NS400 Z,373
 Bajaj,Otras marcas,Street,PULSAR RS200,199
 CFMOTO,Otras marcas,Scooter,150 AURA,150
@@ -269,6 +270,7 @@ KTM,Otras marcas,On Off,KTM 250 SX,249
 KTM,Otras marcas,On Off,KTM 250 SX-F,250
 KTM,Otras marcas,On Off,KTM 350 SX-F,350
 KTM,Otras marcas,Doble Proposito,KTM 390 ADVENTURE,399
+KTM,Otras marcas,Doble Proposito,KTM 390 Adventure X,399
 KTM,Otras marcas,Deportivas,KTM 390 Duke,399
 KTM,Otras marcas,On Off,KTM 450 SX-F,450
 KTM,Otras marcas,On Off,KTM 50 SX,49
@@ -286,6 +288,7 @@ Kawasaki,Japonesas,ATV,Brute Force 300,271
 Kawasaki,Japonesas,ATV,BRUTE FORCE 450 4x4,443
 Kawasaki,Japonesas,ATV,Brute Force 750 4X4,749
 Kawasaki,Japonesas,Crucero,Eliminator ABS,451
+Kawasaki,Japonesas,Crucero,Eliminator SE ABS,451
 Kawasaki,Japonesas,Doble Proposito,KLE500 ABS,451
 Kawasaki,Japonesas,Doble Proposito,KLE500 SE ABS,451
 Kawasaki,Japonesas,Doble Proposito,KLR650,652
@@ -326,7 +329,7 @@ Kawasaki,Japonesas,Side By Side,TERYX 4 H2,999
 Kawasaki,Japonesas,Side By Side,TERYX 5 H2,999
 Kawasaki,Japonesas,Side By Side,TERYX KRX 1000,999
 Kawasaki,Japonesas,Side By Side,TERYX KRX4 1000,999
-Kawasaki,Japonesas,Doble Proposito,Versys 1000 SE,1043
+Kawasaki,Japonesas,Doble Proposito,Versys 1000 SE,1099
 Kawasaki,Japonesas,Doble Proposito,Versys 650 ABS,649
 Kawasaki,Japonesas,Doble Proposito,Versys-X 300,296
 Kawasaki,Japonesas,Doble Proposito,VERSYS-X 300 TOURING ABS,296
@@ -346,7 +349,7 @@ Kawasaki,Japonesas,Deportivas,Z650RS BLACK BALL EDITION ABS,649
 Kawasaki,Japonesas,Deportivas,Z900 ABS,948
 Kawasaki,Japonesas,Deportivas,Z900 RS,948
 Kawasaki,Japonesas,Deportivas,Z900 SE,948
-Kawasaki,Japonesas,Deportivas,Z900RS CAFE ABS,
+Kawasaki,Japonesas,Deportivas,Z900RS CAFE ABS,948
 Suzuki,Japonesas,Scooter,Avenis 125,124
 Suzuki,Japonesas,Trabajo,AX4 (GD115),115
 Suzuki,Japonesas,Scooter,Burgman 125,125
@@ -379,6 +382,7 @@ Suzuki,Japonesas,ATV,KINGQUAD 500,493
 Suzuki,Japonesas,ATV,KINGQUAD 750,722
 Suzuki,Japonesas,Crucero,M109R,1783
 Suzuki,Japonesas,Doble Proposito,V-STROM 1050DE,1037
+Suzuki,Japonesas,Doble Proposito,V-STROM 1050XT,1037
 Suzuki,Japonesas,Doble Proposito,V-STROM 160,155
 Suzuki,Japonesas,Doble Proposito,V-STROM 250SX,249
 Suzuki,Japonesas,Doble Proposito,V-STROM 650 ABS,645
@@ -497,11 +501,11 @@ Yamaha,Japonesas,Doble Proposito,XT700,689
 Yamaha,Japonesas,Doble Proposito,XTZ125,124
 Yamaha,Japonesas,Doble Proposito,XTZ150,149
 Yamaha,Japonesas,Doble Proposito,XTZ250,249
-Yamaha,Japonesas,Trabajo,YB125,125
+Yamaha,Japonesas,Trabajo,YB125,124
 Yamaha,Japonesas,Street,YB125ZR,125
 Yamaha,Japonesas,Trabajo,YBR125C,124
 Yamaha,Japonesas,Doble Proposito,YBR125EG,123
-Yamaha,Japonesas,ATV,YFM700G Grizzly EPS SE,
+Yamaha,Japonesas,ATV,YFM700G Grizzly EPS SE,686
 Yamaha,Japonesas,Scooter,YW125FI,125
 Yamaha,Japonesas,Off Road,YZ 125 70 Aniversario,125
 Yamaha,Japonesas,Off Road,YZ 250 F 70 Aniversario,250

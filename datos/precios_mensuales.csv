@@ -1,160 +1,312 @@
 marca,grupo,categoria,modelo,anio_modelo,mes,precio_lista,bono,precio,fuente
 BMW,Otras marcas,Scooter,C400 GT,2026,2026-11,236900,0,236900,Sitio oficial
+BMW,Otras marcas,Scooter,C400 GT,2026,2026-12,236900,0,236900,Sitio oficial
 BMW,Otras marcas,Scooter,C400X,2026,2026-11,215000,0,215000,Sitio oficial
+BMW,Otras marcas,Scooter,C400X,2026,2026-12,215000,0,215000,Sitio oficial
 BMW,Otras marcas,Electrica,CE 02,2025,2026-11,179900,0,179900,Sitio oficial
 BMW,Otras marcas,Electrica,CE 04,2025,2026-11,290000,0,290000,Sitio oficial
+BMW,Otras marcas,Electrica,CE 04,2025,2026-12,290000,0,290000,Sitio oficial
 BMW,Otras marcas,Doble Proposito,F 800 GS,2026,2026-11,276000,0,276000,Sitio oficial
+BMW,Otras marcas,Doble Proposito,F 800 GS,2027,2026-12,276300,0,276300,Sitio oficial
 BMW,Otras marcas,Doble Proposito,F 900 GS,2027,2026-11,329900,0,329900,Sitio oficial
+BMW,Otras marcas,Doble Proposito,F 900 GS,2027,2026-12,332900,0,332900,Sitio oficial
 BMW,Otras marcas,Doble Proposito,F 900 GS Adventure,2026,2026-11,390400,0,390400,Sitio oficial
+BMW,Otras marcas,Doble Proposito,F 900 GS Adventure,2027,2026-12,396200,0,396200,Sitio oficial
 BMW,Otras marcas,Deportivas,F 900 R,2026,2026-11,232900,0,232900,Sitio oficial
+BMW,Otras marcas,Deportivas,F 900 R,2027,2026-12,309900,0,309900,Sitio oficial
 BMW,Otras marcas,Super Deportivas,F 900 XR,2026,2026-11,332300,0,332300,Sitio oficial
+BMW,Otras marcas,Super Deportivas,F 900 XR,2027,2026-12,338100,0,338100,Sitio oficial
 BMW,Otras marcas,Doble Proposito,G 310 GS,2026,2026-11,141600,0,141600,Sitio oficial
+BMW,Otras marcas,Doble Proposito,G 310 GS,2026,2026-12,141600,0,141600,Sitio oficial
 BMW,Otras marcas,Deportivas,G 310 R,2026,2026-11,125700,0,125700,Sitio oficial
+BMW,Otras marcas,Deportivas,G 310 R,2026,2026-12,125700,0,125700,Sitio oficial
 BMW,Otras marcas,Crucero,K 1600 GT,2024,2026-11,640500,0,640500,Sitio oficial
 BMW,Otras marcas,Crucero,K 1600 GTL,2026,2026-11,699000,0,699000,Sitio oficial
+BMW,Otras marcas,Crucero,K 1600 GTL,2027,2026-12,704300,0,704300,Sitio oficial
 BMW,Otras marcas,Super Deportivas,M 1000 R,2026,2026-11,512700,0,512700,Sitio oficial
+BMW,Otras marcas,Super Deportivas,M 1000 R,2027,2026-12,512800,0,512800,Sitio oficial
 BMW,Otras marcas,Super Deportivas,M 1000 RR,2026,2026-11,790500,0,790500,Sitio oficial
+BMW,Otras marcas,Super Deportivas,M 1000 RR,2027,2026-12,790600,0,790600,Sitio oficial
 BMW,Otras marcas,Super Deportivas,M 1000 XR,2026,2026-11,599900,0,599900,Sitio oficial
+BMW,Otras marcas,Super Deportivas,M 1000 XR,2027,2026-12,600000,0,600000,Sitio oficial
 BMW,Otras marcas,Crucero,R 12,2025,2026-11,317200,0,317200,Sitio oficial
+BMW,Otras marcas,Crucero,R 12,2025,2026-12,317200,0,317200,Sitio oficial
 BMW,Otras marcas,Doble Proposito,R 12 G/S,2026,2026-11,354800,0,354800,Sitio oficial
+BMW,Otras marcas,Doble Proposito,R 12 G/S,2026,2026-12,354800,0,354800,Sitio oficial
 BMW,Otras marcas,Crucero,R 1250 RT,2024,2026-11,548400,0,548400,Sitio oficial
 BMW,Otras marcas,Doble Proposito,R 1300 GS,2026,2026-11,491700,0,491700,Sitio oficial
+BMW,Otras marcas,Doble Proposito,R 1300 GS,2027,2026-12,426000,0,426000,Sitio oficial
 BMW,Otras marcas,Doble Proposito,R 1300 GS A,2026,2026-11,564900,0,564900,Sitio oficial
+BMW,Otras marcas,Doble Proposito,R 1300 GS A,2027,2026-12,567300,0,567300,Sitio oficial
 BMW,Otras marcas,Crucero,R 1300 RT,2027,2026-11,577700,0,577700,Sitio oficial
+BMW,Otras marcas,Crucero,R 1300 RT,2027,2026-12,584300,0,584300,Sitio oficial
 BMW,Otras marcas,Crucero,R 18 Roctane,2024,2026-11,515000,0,515000,Sitio oficial
+BMW,Otras marcas,Crucero,R 18 Roctane,2024,2026-12,515000,0,515000,Sitio oficial
 BMW,Otras marcas,Deportivas,R NINE T,2025,2026-11,384800,0,384800,Sitio oficial
+BMW,Otras marcas,Deportivas,R NINE T,2027,2026-12,387100,0,387100,Sitio oficial
 BMW,Otras marcas,Crucero,R18,2024,2026-11,508700,0,508700,Sitio oficial
+BMW,Otras marcas,Crucero,R18,2024,2026-12,508700,0,508700,Sitio oficial
 BMW,Otras marcas,Deportivas,S 1000 R,2026,2026-11,370600,0,370600,Sitio oficial
+BMW,Otras marcas,Deportivas,S 1000 R,2027,2026-12,372600,0,372600,Sitio oficial
 BMW,Otras marcas,Super Deportivas,S 1000 RR,2026,2026-11,446500,0,446500,Sitio oficial
+BMW,Otras marcas,Super Deportivas,S 1000 RR,2027,2026-12,448900,0,448900,Sitio oficial
 BMW,Otras marcas,Super Deportivas,S 1000 XR,2026,2026-11,495600,0,495600,Sitio oficial
+BMW,Otras marcas,Super Deportivas,S 1000 XR,2027,2026-12,500300,0,500300,Sitio oficial
+Bajaj,Otras marcas,Crucero,Avenger Cruise 220,2022,2026-12,54499,0,54499,Galgo
 Bajaj,Otras marcas,Crucero,Avenger Cruise 220,2026,2026-11,54499,6500,47999,Galgo
 Bajaj,Otras marcas,Trabajo,Boxer 150,2026,2026-11,34499,6500,27999,Galgo
+Bajaj,Otras marcas,Trabajo,Boxer 150,2026,2026-12,34499,0,34499,Galgo
 Bajaj,Otras marcas,Deportivas,Dominar 250,2025,2026-11,73499,0,73499,Galgo
 Bajaj,Otras marcas,Deportivas,Dominar 250,2026,2026-11,73499,0,73499,Galgo
+Bajaj,Otras marcas,Deportivas,Dominar 250,2026,2026-12,73499,0,73499,Galgo
 Bajaj,Otras marcas,Deportivas,Dominar 400,2026,2026-11,98499,0,98499,Galgo
+Bajaj,Otras marcas,Deportivas,Dominar 400,2026,2026-12,98499,0,98499,Galgo
 Bajaj,Otras marcas,Deportivas,Dominar 400 4E,2026,2026-11,97999,0,97999,Galgo
+Bajaj,Otras marcas,Deportivas,Dominar 400 4E,2026,2026-12,97999,0,97999,Galgo
 Bajaj,Otras marcas,Deportivas,Dominar 400 TE,2026,2026-11,95999,5000,90999,Galgo
+Bajaj,Otras marcas,Deportivas,Dominar 400 TE,2026,2026-12,95999,5000,90999,Galgo
 Bajaj,Otras marcas,Street,PULSAR F250,2026,2026-11,71999,10500,61499,Galgo
+Bajaj,Otras marcas,Street,PULSAR F250,2026,2026-12,71999,9500,62499,Galgo
 Bajaj,Otras marcas,Street,PULSAR NS400 Z,2025,2026-11,90999,2500,88499,Galgo
+Bajaj,Otras marcas,Street,PULSAR NS400 Z,2025,2026-12,90999,2500,88499,Galgo
 Bajaj,Otras marcas,Street,PULSAR NS400 Z,2026,2026-11,90999,2500,88499,Galgo
+Bajaj,Otras marcas,Street,PULSAR NS400 Z,2026,2026-12,90999,2500,88499,Galgo
 Bajaj,Otras marcas,Street,PULSAR RS200,2025,2026-11,72499,8500,63999,Galgo
+Bajaj,Otras marcas,Street,PULSAR RS200,2025,2026-12,72499,8500,63999,Galgo
 Bajaj,Otras marcas,Street,PULSAR RS200,2026,2026-11,74499,0,74499,Galgo
+Bajaj,Otras marcas,Street,PULSAR RS200,2026,2026-12,74499,0,74499,Galgo
+Bajaj,Otras marcas,Trabajo,Platina 100,2026,2026-12,28999,4000,24999,Galgo
 Bajaj,Otras marcas,Trabajo,Pulsar 125 NS,2026,2026-11,43499,6000,37499,Galgo
+Bajaj,Otras marcas,Trabajo,Pulsar 125 NS,2026,2026-12,43499,6000,37499,Galgo
 Bajaj,Otras marcas,Street,Pulsar LS 125,2026,2026-11,32499,0,32499,Galgo
+Bajaj,Otras marcas,Street,Pulsar LS 125,2026,2026-12,32499,0,32499,Galgo
 Bajaj,Otras marcas,Street,Pulsar N 125,2026,2026-11,38999,2500,36499,Galgo
+Bajaj,Otras marcas,Street,Pulsar N 125,2026,2026-12,38999,0,38999,Galgo
 Bajaj,Otras marcas,Street,Pulsar N 125 Carburada,2026,2026-11,33999,0,33999,Galgo
+Bajaj,Otras marcas,Street,Pulsar N 125 Carburada,2026,2026-12,33999,0,33999,Galgo
 Bajaj,Otras marcas,Street,Pulsar N 160,2026,2026-11,41099,0,41099,Galgo
+Bajaj,Otras marcas,Street,Pulsar N 160,2026,2026-12,41099,2100,38999,Galgo
 Bajaj,Otras marcas,Street,Pulsar N 160 FI ABS Premium,2026,2026-11,57499,8500,48999,Galgo
+Bajaj,Otras marcas,Street,Pulsar N 160 FI ABS Premium,2026,2026-12,57499,9000,48499,Galgo
 Bajaj,Otras marcas,Street,Pulsar N 250,2026,2026-11,48099,0,48099,Galgo
+Bajaj,Otras marcas,Street,Pulsar N 250,2026,2026-12,48099,2100,45999,Galgo
 Bajaj,Otras marcas,Street,Pulsar N 250 FI,2025,2026-11,69999,11350,58649,Galgo
+Bajaj,Otras marcas,Street,Pulsar N 250 FI,2025,2026-12,69999,11350,58649,Galgo
 Bajaj,Otras marcas,Street,Pulsar N 250 FI,2026,2026-11,69999,0,69999,Galgo
+Bajaj,Otras marcas,Street,Pulsar NS 160,2026,2026-12,50499,7800,42699,Galgo
 Bajaj,Otras marcas,Street,Pulsar NS 200,2025,2026-11,62999,4000,58999,Galgo
+Bajaj,Otras marcas,Street,Pulsar NS 200,2025,2026-12,62999,7800,55199,Galgo
 Bajaj,Otras marcas,Street,Pulsar NS 200,2026,2026-11,61999,8500,53499,Galgo
+Bajaj,Otras marcas,Street,Pulsar NS 200 FI ABS,2026,2026-12,69999,0,69999,Galgo
 CFMOTO,Otras marcas,Scooter,150 AURA,2026,2026-11,69990,0,69990,Sitio oficial
+CFMOTO,Otras marcas,Scooter,150 AURA,2026,2026-12,69990,0,69990,Sitio oficial
 CFMOTO,Otras marcas,Scooter,150SC,2026,2026-11,68800,0,68800,Sitio oficial
+CFMOTO,Otras marcas,Scooter,150SC,2026,2026-12,68800,0,68800,Sitio oficial
 CFMOTO,Otras marcas,Crucero,250CL-C,2025,2026-11,92800,0,92800,Sitio oficial
+CFMOTO,Otras marcas,Crucero,250CL-C,2025,2026-12,92800,0,92800,Sitio oficial
 CFMOTO,Otras marcas,Deportivas,250NK FUN,2026,2026-11,68880,0,68880,Sitio oficial
+CFMOTO,Otras marcas,Deportivas,250NK FUN,2026,2026-12,68880,0,68880,Sitio oficial
 CFMOTO,Otras marcas,Super Deportivas,250SR FUN,2026,2026-11,74900,0,74900,Sitio oficial
+CFMOTO,Otras marcas,Super Deportivas,250SR FUN,2026,2026-12,74900,0,74900,Sitio oficial
 CFMOTO,Otras marcas,Deportivas,300NK,2026,2026-11,83990,0,83990,Sitio oficial
+CFMOTO,Otras marcas,Deportivas,300NK,2026,2026-12,83990,0,83990,Sitio oficial
 CFMOTO,Otras marcas,Super Deportivas,300SR Sport,2026,2026-11,89990,0,89990,Sitio oficial
+CFMOTO,Otras marcas,Super Deportivas,300SR Sport,2026,2026-12,89990,0,89990,Sitio oficial
 CFMOTO,Otras marcas,Crucero,450CL-C,2026,2026-11,134800,0,134800,Sitio oficial
+CFMOTO,Otras marcas,Crucero,450CL-C,2026,2026-12,134800,0,134800,Sitio oficial
 CFMOTO,Otras marcas,Crucero,450CL-C BOBBER,2025,2026-11,135800,0,135800,Sitio oficial
+CFMOTO,Otras marcas,Crucero,450CL-C BOBBER,2025,2026-12,135800,0,135800,Sitio oficial
 CFMOTO,Otras marcas,Doble Proposito,450MT,2025,2026-11,129990,0,129990,Sitio oficial
+CFMOTO,Otras marcas,Doble Proposito,450MT,2025,2026-12,129990,0,129990,Sitio oficial
 CFMOTO,Otras marcas,Deportivas,450NK G2,2027,2026-11,119900,0,119900,Sitio oficial
+CFMOTO,Otras marcas,Deportivas,450NK G2,2027,2026-12,119900,0,119900,Sitio oficial
 CFMOTO,Otras marcas,Super Deportivas,450SR TC,2026,2026-11,134800,0,134800,Sitio oficial
+CFMOTO,Otras marcas,Super Deportivas,450SR TC,2026,2026-12,134800,0,134800,Sitio oficial
 CFMOTO,Otras marcas,Super Deportivas,450SR-S TC,2026,2026-11,147300,0,147300,Sitio oficial
+CFMOTO,Otras marcas,Super Deportivas,450SR-S TC,2026,2026-12,147300,0,147300,Sitio oficial
 CFMOTO,Otras marcas,Super Deportivas,500SR VOOM,2026,2026-11,169990,0,169990,Sitio oficial
+CFMOTO,Otras marcas,Super Deportivas,500SR VOOM,2026,2026-12,169990,0,169990,Sitio oficial
 CFMOTO,Otras marcas,Deportivas,675NK,2026,2026-11,149990,0,149990,Sitio oficial
+CFMOTO,Otras marcas,Deportivas,675NK,2026,2026-12,149990,0,149990,Sitio oficial
 CFMOTO,Otras marcas,Super Deportivas,675SR-R,2026,2026-11,168880,0,168880,Sitio oficial
+CFMOTO,Otras marcas,Super Deportivas,675SR-R,2026,2026-12,168880,0,168880,Sitio oficial
 CFMOTO,Otras marcas,Doble Proposito,700MT G2,2026,2026-11,168800,0,168800,Sitio oficial
+CFMOTO,Otras marcas,Doble Proposito,700MT G2,2026,2026-12,168800,0,168800,Sitio oficial
 CFMOTO,Otras marcas,Doble Proposito,800MT EXPLORE EDITION,2026,2026-11,259999,0,259999,Sitio oficial
+CFMOTO,Otras marcas,Doble Proposito,800MT EXPLORE EDITION,2026,2026-12,259999,0,259999,Sitio oficial
 CFMOTO,Otras marcas,Doble Proposito,800MT-X,2026,2026-11,209999,0,209999,Sitio oficial
+CFMOTO,Otras marcas,Doble Proposito,800MT-X,2026,2026-12,209999,0,209999,Sitio oficial
 CFMOTO,Otras marcas,Deportivas,800NK TC,2026,2026-11,199999,0,199999,Sitio oficial
+CFMOTO,Otras marcas,Deportivas,800NK TC,2026,2026-12,199999,0,199999,Sitio oficial
 CFMOTO,Otras marcas,ATV,C4 Touring,2026,2026-11,149900,0,149900,Sitio oficial
+CFMOTO,Otras marcas,ATV,C4 Touring,2026,2026-12,149900,0,149900,Sitio oficial
 CFMOTO,Otras marcas,ATV,C5 Touring,2026,2026-11,165900,0,165900,Sitio oficial
+CFMOTO,Otras marcas,ATV,C5 Touring,2026,2026-12,165900,0,165900,Sitio oficial
 CFMOTO,Otras marcas,ATV,CFORCE 1000 Mud Version,2026,2026-11,319999,0,319999,Sitio oficial
+CFMOTO,Otras marcas,ATV,CFORCE 1000 Mud Version,2026,2026-12,319999,0,319999,Sitio oficial
 CFMOTO,Otras marcas,ATV,CFORCE 1000 Overland,2026,2026-11,318800,0,318800,Sitio oficial
+CFMOTO,Otras marcas,ATV,CFORCE 1000 Overland,2026,2026-12,318800,0,318800,Sitio oficial
 CFMOTO,Otras marcas,ATV,CFORCE 1000 Touring,2026,2026-11,286800,0,286800,Sitio oficial
+CFMOTO,Otras marcas,ATV,CFORCE 1000 Touring,2026,2026-12,286800,0,286800,Sitio oficial
 CFMOTO,Otras marcas,ATV,CFORCE 110,2026,2026-11,35800,0,35800,Sitio oficial
+CFMOTO,Otras marcas,ATV,CFORCE 110,2026,2026-12,35800,0,35800,Sitio oficial
 CFMOTO,Otras marcas,ATV,CFORCE 625 Touring,2026,2026-11,194800,0,194800,Sitio oficial
+CFMOTO,Otras marcas,ATV,CFORCE 625 Touring,2026,2026-12,194800,0,194800,Sitio oficial
 CFMOTO,Otras marcas,ATV,CFORCE 850 Touring,2026,2026-11,262800,0,262800,Sitio oficial
+CFMOTO,Otras marcas,ATV,CFORCE 850 Touring,2026,2026-12,262800,0,262800,Sitio oficial
 CFMOTO,Otras marcas,Side By Side,U10 PRO,2026,2026-11,419900,0,419900,Sitio oficial
+CFMOTO,Otras marcas,Side By Side,U10 PRO,2026,2026-12,419900,0,419900,Sitio oficial
 CFMOTO,Otras marcas,Side By Side,U10 PRO HIGHLAND,2026,2026-11,498800,0,498800,Sitio oficial
+CFMOTO,Otras marcas,Side By Side,U10 PRO HIGHLAND,2026,2026-12,498800,0,498800,Sitio oficial
 CFMOTO,Otras marcas,Side By Side,U10 XL PRO,2026,2026-11,469900,0,469900,Sitio oficial
+CFMOTO,Otras marcas,Side By Side,U10 XL PRO,2026,2026-12,469900,0,469900,Sitio oficial
 CFMOTO,Otras marcas,Side By Side,U10 XL PRO HIGHLAND,2026,2026-11,579900,0,579900,Sitio oficial
+CFMOTO,Otras marcas,Side By Side,U10 XL PRO HIGHLAND,2026,2026-12,579900,0,579900,Sitio oficial
 CFMOTO,Otras marcas,Side By Side,UFORCE 800 XL,2025,2026-11,339999,0,339999,Sitio oficial
+CFMOTO,Otras marcas,Side By Side,UFORCE 800 XL,2025,2026-12,339999,0,339999,Sitio oficial
 CFMOTO,Otras marcas,Street,XO PAPIO RACER,2026,2026-11,54800,0,54800,Sitio oficial
+CFMOTO,Otras marcas,Street,XO PAPIO RACER,2026,2026-12,54800,0,54800,Sitio oficial
 CFMOTO,Otras marcas,Side By Side,Z10,2026,2026-11,549999,0,549999,Sitio oficial
+CFMOTO,Otras marcas,Side By Side,Z10,2026,2026-12,549999,0,549999,Sitio oficial
 CFMOTO,Otras marcas,Side By Side,Z10-4,2026,2026-11,599999,0,599999,Sitio oficial
+CFMOTO,Otras marcas,Side By Side,Z10-4,2026,2026-12,599999,0,599999,Sitio oficial
 CFMOTO,Otras marcas,Side By Side,ZFORCE 950 SPORT,2026,2026-11,344900,0,344900,Sitio oficial
+CFMOTO,Otras marcas,Side By Side,ZFORCE 950 SPORT,2026,2026-12,344900,0,344900,Sitio oficial
 CFMOTO,Otras marcas,Side By Side,ZFORCE 950 SPORT 4,2026,2026-11,386800,0,386800,Sitio oficial
+CFMOTO,Otras marcas,Side By Side,ZFORCE 950 SPORT 4,2026,2026-12,386800,0,386800,Sitio oficial
 Honda,Japonesas,Scooter,ADV350,2026,2026-11,142990,0,142990,Sitio oficial
+Honda,Japonesas,Scooter,ADV350,2026,2026-12,142990,0,142990,Sitio oficial
 Honda,Japonesas,Street,CB190R. 2.0,2027,2026-11,60990,2000,58990,Sitio oficial
 Honda,Japonesas,Deportivas,CB300F Twister,2025,2026-11,105990,0,105990,Sitio oficial
+Honda,Japonesas,Deportivas,CB300F Twister,2025,2026-12,105990,10000,95990,Sitio oficial
 Honda,Japonesas,Crucero,CB350,2026,2026-11,85490,0,85490,Sitio oficial
+Honda,Japonesas,Crucero,CB350,2026,2026-12,85490,8000,77490,Sitio oficial
 Honda,Japonesas,Crucero,CB350 H'NESS,2026,2026-11,83990,0,83990,Sitio oficial
 Honda,Japonesas,Deportivas,CB650R,2026,2026-11,219990,0,219990,Sitio oficial
+Honda,Japonesas,Deportivas,CB650R,2026,2026-12,219990,20000,199990,Sitio oficial
+Honda,Japonesas,Deportivas,CB650R E-CLUTCH,2025,2026-12,220490,0,220490,Sitio oficial
 Honda,Japonesas,Deportivas,CB650R E-CLUTCH,2026,2026-11,229990,0,229990,Sitio oficial
+Honda,Japonesas,Deportivas,CB650R E-CLUTCH,2026,2026-12,229990,0,229990,Sitio oficial
 Honda,Japonesas,Deportivas,CB750,2025,2026-11,201990,0,201990,Sitio oficial
+Honda,Japonesas,Deportivas,CB750,2025,2026-12,201990,0,201990,Sitio oficial
 Honda,Japonesas,Deportivas,CBF125 Twister,2026,2026-11,35490,4000,31490,Sitio oficial
 Honda,Japonesas,Deportivas,CBF125 Twister,2027,2026-11,35490,0,35490,Sitio oficial
+Honda,Japonesas,Deportivas,CBF125 Twister,2027,2026-12,35490,4000,31490,Sitio oficial
 Honda,Japonesas,Trabajo,CBF150S,2026,2026-11,43490,3000,40490,Sitio oficial
+Honda,Japonesas,Trabajo,CBF150S,2026,2026-12,43490,0,43490,Sitio oficial
 Honda,Japonesas,Deportivas,CBF160 Invicta,2026,2026-11,51990,0,51990,Sitio oficial
+Honda,Japonesas,Deportivas,CBF160 Invicta,2026,2026-12,51990,3000,48990,Sitio oficial
 Honda,Japonesas,Super Deportivas,CBR1000RR R FIREBLADE.,2026,2026-11,689990,0,689990,Sitio oficial
+Honda,Japonesas,Super Deportivas,CBR1000RR R FIREBLADE.,2026,2026-12,689990,0,689990,Sitio oficial
 Honda,Japonesas,Deportivas,CBR500R,2026,2026-11,159990,0,159990,Sitio oficial
+Honda,Japonesas,Deportivas,CBR500R,2026,2026-12,159990,0,159990,Sitio oficial
 Honda,Japonesas,Deportivas,CBR500R E-CLUTCH,2026,2026-11,164990,0,164990,Sitio oficial
+Honda,Japonesas,Deportivas,CBR500R E-CLUTCH,2026,2026-12,164990,0,164990,Sitio oficial
 Honda,Japonesas,Doble Proposito,CFR1100D4 Africa,2026,2026-11,409990,0,409990,Sitio oficial
+Honda,Japonesas,Doble Proposito,CFR1100D4 Africa,2026,2026-12,409990,0,409990,Sitio oficial
 Honda,Japonesas,Off Road,CFR250RX,2025,2026-11,205990,0,205990,Sitio oficial
+Honda,Japonesas,Off Road,CFR250RX,2025,2026-12,205990,0,205990,Sitio oficial
 Honda,Japonesas,Off Road,CFR450R,2024,2026-11,222990,0,222990,Sitio oficial
+Honda,Japonesas,Off Road,CFR450R,2024,2026-12,222990,0,222990,Sitio oficial
 Honda,Japonesas,Off Road,CFR450RX,2025,2026-11,230990,0,230990,Sitio oficial
+Honda,Japonesas,Off Road,CFR450RX,2025,2026-12,230990,0,230990,Sitio oficial
 Honda,Japonesas,Off Road,CFR450X,2024,2026-11,238490,0,238490,Sitio oficial
+Honda,Japonesas,Off Road,CFR450X,2024,2026-12,238490,0,238490,Sitio oficial
 Honda,Japonesas,Trabajo,CGL125 Tool,2027,2026-11,28990,0,28990,Sitio oficial
+Honda,Japonesas,Trabajo,CGL125 Tool,2027,2026-12,28990,0,28990,Sitio oficial
 Honda,Japonesas,Crucero,CMX500A Rebel,2025,2026-11,171990,0,171990,Sitio oficial
+Honda,Japonesas,Crucero,CMX500A Rebel,2025,2026-12,171990,0,171990,Sitio oficial
 Honda,Japonesas,Crucero,CMX500A2 SE,2025,2026-11,176990,0,176990,Sitio oficial
+Honda,Japonesas,Crucero,CMX500A2 SE,2025,2026-12,176990,0,176990,Sitio oficial
 Honda,Japonesas,Doble Proposito,CRF1100A AFRICA TWIN,2026,2026-11,334490,0,334490,Sitio oficial
+Honda,Japonesas,Doble Proposito,CRF1100A AFRICA TWIN,2026,2026-12,334490,0,334490,Sitio oficial
 Honda,Japonesas,Doble Proposito,CRF1100A4 AFRICA TWIN ADVENTURE SPORTS,2026,2026-11,389990,0,389990,Sitio oficial
+Honda,Japonesas,Doble Proposito,CRF1100A4 AFRICA TWIN ADVENTURE SPORTS,2026,2026-12,389990,0,389990,Sitio oficial
 Honda,Japonesas,Doble Proposito,CRF1100D,2026,2026-11,354490,0,354490,Sitio oficial
+Honda,Japonesas,Doble Proposito,CRF1100D,2026,2026-12,354490,0,354490,Sitio oficial
 Honda,Japonesas,Off Road,CRF110F,2025,2026-11,55490,0,55490,Sitio oficial
+Honda,Japonesas,Off Road,CRF110F,2025,2026-12,55490,0,55490,Sitio oficial
 Honda,Japonesas,Off Road,CRF125F,2024,2026-11,70490,0,70490,Sitio oficial
+Honda,Japonesas,Off Road,CRF125F,2024,2026-12,70490,0,70490,Sitio oficial
 Honda,Japonesas,Off Road,CRF125FB Big Wheel,2025,2026-11,72490,0,72490,Sitio oficial
 Honda,Japonesas,Off Road,CRF250R,2025,2026-11,198590,0,198590,Sitio oficial
+Honda,Japonesas,Off Road,CRF250R,2025,2026-12,198590,0,198590,Sitio oficial
 Honda,Japonesas,Off Road,CRF50F,2025,2026-11,42990,0,42990,Sitio oficial
+Honda,Japonesas,Off Road,CRF50F,2025,2026-12,42990,0,42990,Sitio oficial
 Honda,Japonesas,Scooter,Cruising 125,2025,2026-11,43990,0,43990,Sitio oficial
+Honda,Japonesas,Scooter,Cruising 125,2025,2026-12,43990,0,43990,Sitio oficial
+Honda,Japonesas,Scooter,Dio 110,2026,2026-12,37490,0,37490,Sitio oficial
 Honda,Japonesas,Scooter,Dio 110,2027,2026-11,37490,3000,34490,Sitio oficial
+Honda,Japonesas,Scooter,Dio 110,2027,2026-12,37490,0,37490,Sitio oficial
 Honda,Japonesas,Scooter,Dio 125,2027,2026-11,45990,0,45990,Sitio oficial
+Honda,Japonesas,Scooter,Dio 125,2027,2026-12,45990,0,45990,Sitio oficial
 Honda,Japonesas,Trabajo,GL150 Cargo,2027,2026-11,39990,3000,36990,Sitio oficial
+Honda,Japonesas,Trabajo,GL150 Cargo,2027,2026-12,39990,0,39990,Sitio oficial
 Honda,Japonesas,Scooter,MONKEY 125,2026,2026-11,89990,0,89990,Sitio oficial
+Honda,Japonesas,Scooter,MONKEY 125,2026,2026-12,89990,0,89990,Sitio oficial
 Honda,Japonesas,Scooter,NAVI,2026,2026-11,32990,3000,29990,Sitio oficial
+Honda,Japonesas,Scooter,NAVI,2026,2026-12,32990,0,32990,Sitio oficial
+Honda,Japonesas,Scooter,NAVI,2027,2026-12,32990,0,32990,Sitio oficial
 Honda,Japonesas,Doble Proposito,NC750XA,2026,2026-11,206990,0,206990,Sitio oficial
+Honda,Japonesas,Doble Proposito,NC750XA,2026,2026-12,206990,0,206990,Sitio oficial
+Honda,Japonesas,Doble Proposito,NC750XA,2027,2026-12,213490,10000,203490,Sitio oficial
 Honda,Japonesas,Doble Proposito,NC750XD,2026,2026-11,227990,0,227990,Sitio oficial
+Honda,Japonesas,Doble Proposito,NC750XD,2026,2026-12,227990,0,227990,Sitio oficial
 Honda,Japonesas,Doble Proposito,NT1100A,2026,2026-11,290990,0,290990,Sitio oficial
+Honda,Japonesas,Doble Proposito,NT1100A,2026,2026-12,290990,0,290990,Sitio oficial
+Honda,Japonesas,Doble Proposito,NT1100D,2025,2026-12,307990,0,307990,Sitio oficial
 Honda,Japonesas,Doble Proposito,NT1100D,2026,2026-11,323490,0,323490,Sitio oficial
 Honda,Japonesas,Doble Proposito,NX 500,2026,2026-11,149990,0,149990,Sitio oficial
+Honda,Japonesas,Doble Proposito,NX 500,2026,2026-12,149990,0,149990,Sitio oficial
 Honda,Japonesas,Doble Proposito,NX190,2027,2026-11,64990,3000,61990,Sitio oficial
+Honda,Japonesas,Doble Proposito,NX190,2027,2026-12,64990,3000,61990,Sitio oficial
 Honda,Japonesas,Doble Proposito,NX500 E-CLUTCH,2026,2026-11,154990,0,154990,Sitio oficial
+Honda,Japonesas,Doble Proposito,NX500 E-CLUTCH,2026,2026-12,154990,0,154990,Sitio oficial
 Honda,Japonesas,Side By Side,PIONNER 520,2025,2026-11,364990,0,364990,Sitio oficial
+Honda,Japonesas,Side By Side,PIONNER 520,2025,2026-12,364990,0,364990,Sitio oficial
 Honda,Japonesas,Crucero,Rebel 1100,2025,2026-11,260590,0,260590,Sitio oficial
+Honda,Japonesas,Crucero,Rebel 1100,2025,2026-12,260590,0,260590,Sitio oficial
 Honda,Japonesas,Crucero,Rebel 1100 D3,2025,2026-11,281990,0,281990,Sitio oficial
+Honda,Japonesas,Crucero,Rebel 1100 D3,2025,2026-12,281990,30000,251990,Sitio oficial
 Honda,Japonesas,Side By Side,TALON 10004XD,2025,2026-11,737000,0,737000,Sitio oficial
 Honda,Japonesas,Side By Side,TALON 1000X,2024,2026-11,650000,0,650000,Sitio oficial
+Honda,Japonesas,Side By Side,TALON 1000X,2024,2026-12,650000,0,650000,Sitio oficial
 Honda,Japonesas,Side By Side,TALON 1000X 4,2025,2026-11,720000,0,720000,Sitio oficial
+Honda,Japonesas,Side By Side,TALON 1000X 4,2025,2026-12,720000,0,720000,Sitio oficial
 Honda,Japonesas,Doble Proposito,TRANSALP,2026,2026-11,234990,0,234990,Sitio oficial
+Honda,Japonesas,Doble Proposito,TRANSALP,2026,2026-12,234990,0,234990,Sitio oficial
 Honda,Japonesas,ATV,TRX250TM,2026,2026-11,166990,0,166990,Sitio oficial
+Honda,Japonesas,ATV,TRX250TM,2026,2026-12,166990,0,166990,Sitio oficial
 Honda,Japonesas,ATV,TRX250X,2025,2026-11,166990,0,166990,Sitio oficial
+Honda,Japonesas,ATV,TRX250X,2025,2026-12,166990,0,166990,Sitio oficial
 Honda,Japonesas,ATV,TRX420FM,2026,2026-11,215990,0,215990,Sitio oficial
+Honda,Japonesas,ATV,TRX420FM,2026,2026-12,215990,0,215990,Sitio oficial
 Honda,Japonesas,ATV,TRX420FMA,2026,2026-11,215990,0,215990,Sitio oficial
+Honda,Japonesas,ATV,TRX420FMA,2026,2026-12,215990,0,215990,Sitio oficial
 Honda,Japonesas,ATV,TRX420TM,2026,2026-11,198990,0,198990,Sitio oficial
+Honda,Japonesas,ATV,TRX420TM,2027,2026-12,198990,0,198990,Sitio oficial
 Honda,Japonesas,ATV,TRX420TMA,2026,2026-11,193990,0,193990,Sitio oficial
+Honda,Japonesas,ATV,TRX420TMA,2026,2026-12,193990,20000,173990,Sitio oficial
 Honda,Japonesas,ATV,TRX520 A,2025,2026-11,273990,0,273990,Sitio oficial
 Honda,Japonesas,ATV,TRX520FA7,2025,2026-11,281490,0,281490,Sitio oficial
+Honda,Japonesas,ATV,TRX520FA7,2025,2026-12,281490,0,281490,Sitio oficial
 Honda,Japonesas,ATV,TRX520FM,2026,2026-11,226990,0,226990,Sitio oficial
+Honda,Japonesas,ATV,TRX520FM,2026,2026-12,226990,0,226990,Sitio oficial
 Honda,Japonesas,ATV,TRX520FM2,2026,2026-11,229990,0,229990,Sitio oficial
+Honda,Japonesas,ATV,TRX520FM2,2026,2026-12,229990,0,229990,Sitio oficial
 Honda,Japonesas,ATV,TRX520FM6A,2026,2026-11,261490,0,261490,Sitio oficial
+Honda,Japonesas,ATV,TRX520FM6A,2026,2026-12,261490,0,261490,Sitio oficial
 Honda,Japonesas,ATV,TRX520FMA,2026,2026-11,221990,0,221990,Sitio oficial
+Honda,Japonesas,ATV,TRX520FMA,2026,2026-12,221990,0,221990,Sitio oficial
 Honda,Japonesas,ATV,TRX700FA,2026,2026-11,364990,0,364990,Sitio oficial
+Honda,Japonesas,ATV,TRX700FA,2026,2026-12,364990,0,364990,Sitio oficial
 Honda,Japonesas,Scooter,Wave 110,2026,2026-11,34990,0,34990,Sitio oficial
+Honda,Japonesas,Scooter,Wave 110,2026,2026-12,34990,0,34990,Sitio oficial
 Honda,Japonesas,Doble Proposito,XR150LE,2026,2026-11,50990,0,50990,Sitio oficial
+Honda,Japonesas,Doble Proposito,XR150LE,2027,2026-12,43990,0,43990,Sitio oficial
 Honda,Japonesas,Doble Proposito,XR190L,2026,2026-11,63990,4000,59990,Sitio oficial
+Honda,Japonesas,Doble Proposito,XR190L,2026,2026-12,63990,0,63990,Sitio oficial
+Honda,Japonesas,Doble Proposito,XR190L,2027,2026-12,60990,0,60990,Sitio oficial
 Honda,Japonesas,Doble Proposito,XRE300 XR300L,2025,2026-11,134990,0,134990,Sitio oficial
 Italika,Otras marcas,Street,125Z,2026,2026-11,42499,20500,21999,Sitio oficial
 Italika,Otras marcas,Street,125Z Grafito,2026,2026-11,42499,15500,26999,Sitio oficial
@@ -201,101 +353,205 @@ Italika,Otras marcas,Deportivas,Vort-X 300,2026,2026-11,79499,21000,58499,Sitio 
 Italika,Otras marcas,Deportivas,Vort-X 300R,2026,2026-11,85999,23000,62999,Sitio oficial
 Italika,Otras marcas,Scooter,WS150 Sport,2026,2026-11,34499,11500,22999,Sitio oficial
 Italika,Otras marcas,Scooter,WS175 Sport,2026,2026-11,35999,11000,24999,Sitio oficial
+KTM,Otras marcas,Deportivas,KTM 200 Duke,2026,2026-12,84999,0,84999,Galgo
+KTM,Otras marcas,Deportivas,KTM 250 Duke,2026,2026-12,104900,0,104900,Galgo
+KTM,Otras marcas,Doble Proposito,KTM 390 Adventure X,2026,2026-12,138900,0,138900,Galgo
+KTM,Otras marcas,Deportivas,KTM 390 Duke,2026,2026-12,138900,0,138900,Galgo
 Kawasaki,Japonesas,ATV,BRUTE FORCE 450 4x4,2026,2026-11,159990,10000,149990,Sitio oficial
+Kawasaki,Japonesas,ATV,BRUTE FORCE 450 4x4,2026,2026-12,159990,10000,149990,Sitio oficial
+Kawasaki,Japonesas,ATV,BRUTE FORCE 450 4x4,2027,2026-12,159990,0,159990,Sitio oficial
+Kawasaki,Japonesas,ATV,Brute Force 300,2025,2026-12,124490,5000,119490,Sitio oficial
 Kawasaki,Japonesas,ATV,Brute Force 300,2026,2026-11,124490,24500,99990,Sitio oficial
+Kawasaki,Japonesas,ATV,Brute Force 300,2026,2026-12,124490,10000,114490,Sitio oficial
 Kawasaki,Japonesas,ATV,Brute Force 300,2027,2026-11,124490,0,124490,Sitio oficial
+Kawasaki,Japonesas,ATV,Brute Force 300,2027,2026-12,124490,0,124490,Sitio oficial
 Kawasaki,Japonesas,ATV,Brute Force 750 4X4,2026,2026-11,254990,0,254990,Sitio oficial
+Kawasaki,Japonesas,ATV,Brute Force 750 4X4,2026,2026-12,254990,10000,244990,Sitio oficial
 Kawasaki,Japonesas,Crucero,Eliminator ABS,2026,2026-11,158290,20000,138290,Sitio oficial
+Kawasaki,Japonesas,Crucero,Eliminator ABS,2026,2026-12,158290,20000,138290,Sitio oficial
 Kawasaki,Japonesas,Crucero,Eliminator ABS,2027,2026-11,164490,0,164490,Sitio oficial
+Kawasaki,Japonesas,Crucero,Eliminator ABS,2027,2026-12,164490,0,164490,Sitio oficial
+Kawasaki,Japonesas,Crucero,Eliminator SE ABS,2025,2026-12,156590,5000,151590,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,KLE500 ABS,2026,2026-11,159990,15000,144990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,KLE500 ABS,2026,2026-12,159990,15000,144990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,KLE500 ABS,2027,2026-12,159990,0,159990,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,KLE500 SE ABS,2026,2026-11,177990,10000,167990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,KLE500 SE ABS,2026,2026-12,177990,10000,167990,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,KLR650,2026,2026-11,169990,0,169990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,KLR650,2026,2026-12,169990,0,169990,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,KLX110 L,2026,2026-11,75990,15000,60990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,KLX110 L,2026,2026-12,75990,15198,60792,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,KLX110 R,2026,2026-11,66490,15000,51490,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,KLX110 R,2026,2026-12,66490,13298,53192,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,KLX140 R,2026,2026-11,90190,15000,75190,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,KLX140 R,2026,2026-12,90190,15000,75190,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,KLX300,2026,2026-11,149990,10000,139990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,KLX300,2026,2026-12,149990,10000,139990,Sitio oficial
 Kawasaki,Japonesas,Off Road,KLX300R,2027,2026-11,147990,0,147990,Sitio oficial
+Kawasaki,Japonesas,Off Road,KLX300R,2027,2026-12,147990,0,147990,Sitio oficial
 Kawasaki,Japonesas,Off Road,KX250,2026,2026-11,224990,0,224990,Sitio oficial
+Kawasaki,Japonesas,Off Road,KX250,2026,2026-12,224990,0,224990,Sitio oficial
 Kawasaki,Japonesas,Off Road,KX250,2027,2026-11,225000,0,225000,Sitio oficial
+Kawasaki,Japonesas,Off Road,KX250,2027,2026-12,225000,0,225000,Sitio oficial
 Kawasaki,Japonesas,Off Road,KX250X,2027,2026-11,230000,0,230000,Sitio oficial
+Kawasaki,Japonesas,Off Road,KX250X,2027,2026-12,230000,0,230000,Sitio oficial
+Kawasaki,Japonesas,Off Road,KX450,2025,2026-12,234990,20000,214990,Sitio oficial
 Kawasaki,Japonesas,Off Road,KX450,2026,2026-11,234990,0,234990,Sitio oficial
+Kawasaki,Japonesas,Off Road,KX450,2026,2026-12,234990,0,234990,Sitio oficial
 Kawasaki,Japonesas,Off Road,KX450X,2026,2026-11,239490,0,239490,Sitio oficial
+Kawasaki,Japonesas,Off Road,KX450X,2026,2026-12,239490,0,239490,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA 1100SX SE ABS,2027,2026-11,359900,0,359900,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA 1100SX SE ABS,2027,2026-12,359900,0,359900,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA 300 ABS,2026,2026-11,119990,10000,109990,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA 300 ABS,2026,2026-12,119990,10000,109990,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA 500 SE ABS,2025,2026-12,151290,5000,146290,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA 500 SE ABS,2026,2026-11,151290,5000,146290,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA 500 SE ABS,2026,2026-12,151290,5000,146290,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA 500 SE ABS,2027,2026-11,151290,0,151290,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA 500 SE ABS,2027,2026-12,151290,0,151290,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA 650,2026,2026-11,190990,22000,168990,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA 650,2026,2026-12,190990,22000,168990,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA H2 CARBON ABS,2026,2026-11,899990,0,899990,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA H2 CARBON ABS,2026,2026-12,899990,0,899990,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA H2 CARBON ABS,2027,2026-11,899900,0,899900,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA H2 CARBON ABS,2027,2026-12,899900,0,899900,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA H2 SX SE ABS,2026,2026-11,722190,75000,647190,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA H2 SX SE ABS,2026,2026-12,722190,75000,647190,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA H2R ABS,2026,2026-11,1445890,0,1445890,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA H2R ABS,2026,2026-12,1445890,0,1445890,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA H2R ABS,2027,2026-11,1446600,0,1446600,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA H2R ABS,2027,2026-12,1446600,0,1446600,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA ZX-4R ABS,2026,2026-11,199990,0,199990,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA ZX-4R ABS,2026,2026-12,199990,0,199990,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA ZX-4RR ABS,2026,2026-11,215490,0,215490,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA ZX-4RR ABS,2026,2026-12,215490,0,215490,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,NINJA ZX-4RR ABS,2027,2026-11,215490,0,215490,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,NINJA ZX-4RR ABS,2027,2026-12,215490,0,215490,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,Ninja 1100 SX,2026,2026-11,339990,0,339990,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja 1100 SX,2026,2026-12,339990,0,339990,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja 500 ABS,2025,2026-12,134790,5000,129790,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,Ninja 500 ABS,2026,2026-11,134990,5000,129990,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja 500 ABS,2026,2026-12,134990,5000,129990,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,Ninja 500 ABS,2027,2026-11,134990,0,134990,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja 500 ABS,2027,2026-12,134990,0,134990,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,Ninja H2 ABS,2026,2026-11,799990,0,799990,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,Ninja H2 ABS,2027,2026-11,799900,0,799900,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja H2 ABS,2027,2026-12,799900,0,799900,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja ZX-10R ABS,2025,2026-12,435390,0,435390,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,Ninja ZX-10R ABS,2026,2026-11,435390,0,435390,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja ZX-10R ABS,2026,2026-12,435390,0,435390,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja ZX-6R ABS,2025,2026-12,255490,5000,250490,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,Ninja ZX-6R ABS,2026,2026-11,255490,5000,250490,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja ZX-6R ABS,2026,2026-12,255490,5000,250490,Sitio oficial
 Kawasaki,Japonesas,Super Deportivas,Ninja ZX-6R ABS,2027,2026-11,255490,0,255490,Sitio oficial
+Kawasaki,Japonesas,Super Deportivas,Ninja ZX-6R ABS,2027,2026-12,255490,0,255490,Sitio oficial
 Kawasaki,Japonesas,Side By Side,TERYX 4 H2,2026,2026-11,999990,0,999990,Sitio oficial
+Kawasaki,Japonesas,Side By Side,TERYX 4 H2,2026,2026-12,999990,0,999990,Sitio oficial
 Kawasaki,Japonesas,Side By Side,TERYX 5 H2,2026,2026-11,1174690,0,1174690,Sitio oficial
+Kawasaki,Japonesas,Side By Side,TERYX 5 H2,2026,2026-12,1174690,0,1174690,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,VERSYS-X 300 TOURING ABS,2026,2026-11,132490,18000,114490,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,VERSYS-X 300 TOURING ABS,2026,2026-12,132490,18000,114490,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,VERSYS-X 300 TOURING ABS,2027,2026-11,132490,0,132490,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,VERSYS-X 300 TOURING ABS,2027,2026-12,132490,0,132490,Sitio oficial
+Kawasaki,Japonesas,Crucero,VULCAN S,2025,2026-12,186490,0,186490,Sitio oficial
 Kawasaki,Japonesas,Crucero,VULCAN S,2026,2026-11,190990,15000,175990,Sitio oficial
+Kawasaki,Japonesas,Crucero,VULCAN S,2026,2026-12,190990,15000,175990,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,Versys 1000 SE,2026,2026-11,389990,0,389990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,Versys 1000 SE,2026,2026-12,389990,0,389990,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,Versys 1000 SE,2027,2026-11,397600,0,397600,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,Versys 1000 SE,2027,2026-12,397600,0,397600,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,Versys 650 ABS,2026,2026-11,204990,5000,199990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,Versys 650 ABS,2026,2026-12,204990,5000,199990,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,Versys 650 ABS,2027,2026-11,205990,0,205990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,Versys 650 ABS,2027,2026-12,205990,0,205990,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,Versys-X 300,2026,2026-11,117990,18000,99990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,Versys-X 300,2026,2026-12,117990,18000,99990,Sitio oficial
 Kawasaki,Japonesas,Doble Proposito,Versys-X 300,2027,2026-11,117990,0,117990,Sitio oficial
+Kawasaki,Japonesas,Doble Proposito,Versys-X 300,2027,2026-12,117990,0,117990,Sitio oficial
+Kawasaki,Japonesas,Crucero,Vulcan 900 Classic,2025,2026-12,211990,25000,186990,Sitio oficial
 Kawasaki,Japonesas,Crucero,Vulcan 900 Classic,2026,2026-11,211990,25000,186990,Sitio oficial
 Kawasaki,Japonesas,Street,W175 LTD,2026,2026-11,76990,25000,51990,Sitio oficial
+Kawasaki,Japonesas,Street,W175 LTD,2026,2026-12,76990,25000,51990,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z H2,2027,2026-11,453600,0,453600,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z H2,2027,2026-12,453600,0,453600,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z1100 SE ABS,2026,2026-11,299290,5000,294290,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z1100 SE ABS,2026,2026-12,299290,5000,294290,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z1100 SE ABS,2027,2026-11,299900,0,299900,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z1100 SE ABS,2027,2026-12,299900,0,299900,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z500 ABS,2026,2026-11,132690,12700,119990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z500 ABS,2026,2026-12,132690,12700,119990,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z500 ABS,2027,2026-11,129990,0,129990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z500 ABS,2027,2026-12,129990,0,129990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z500 SE ABS,2025,2026-12,139790,5000,134790,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z500 SE ABS,2026,2026-11,148990,19000,129990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z500 SE ABS,2026,2026-12,148990,19000,129990,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z650 S ABS,2026,2026-11,180990,31000,149990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z650 S ABS,2026,2026-12,180990,31000,149990,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z650 S ABS,2027,2026-11,162990,0,162990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z650 S ABS,2027,2026-12,162990,0,162990,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z650RS BLACK BALL EDITION ABS,2027,2026-11,187000,0,187000,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z650RS BLACK BALL EDITION ABS,2027,2026-12,187000,0,187000,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z900 ABS,2025,2026-12,204990,5000,199990,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z900 ABS,2026,2026-11,211090,0,211090,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z900 ABS,2026,2026-12,211090,0,211090,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z900 ABS,2027,2026-11,211990,0,211990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z900 ABS,2027,2026-12,211990,0,211990,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z900 RS,2026,2026-11,299990,5000,294990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z900 RS,2026,2026-12,299990,5000,294990,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z900 RS,2027,2026-11,305900,0,305900,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z900 RS,2027,2026-12,305900,0,305900,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z900 SE,2025,2026-12,245690,5000,240690,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z900 SE,2026,2026-11,245690,0,245690,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z900 SE,2026,2026-12,245690,0,245690,Sitio oficial
 Kawasaki,Japonesas,Deportivas,Z900 SE,2027,2026-11,245990,0,245990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z900 SE,2027,2026-12,245990,0,245990,Sitio oficial
+Kawasaki,Japonesas,Deportivas,Z900RS CAFE ABS,2025,2026-12,273490,0,273490,Sitio oficial
 Suzuki,Japonesas,Trabajo,AX4 (GD115),2026,2026-11,33000,0,33000,Sitio oficial
+Suzuki,Japonesas,Trabajo,AX4 (GD115),2026,2026-12,33000,0,33000,Galgo
 Suzuki,Japonesas,Scooter,Avenis 125,2026,2026-11,48000,0,48000,Sitio oficial
 Suzuki,Japonesas,Scooter,Burgman 125,2027,2026-11,51000,0,51000,Sitio oficial
 Suzuki,Japonesas,Crucero,C50 BOULEVARD,2023,2026-11,211000,0,211000,Sitio oficial
+Suzuki,Japonesas,Doble Proposito,DR150,2026,2026-12,50000,4000,46000,Galgo
 Suzuki,Japonesas,Doble Proposito,DR160,2027,2026-11,54000,0,54000,Sitio oficial
+Suzuki,Japonesas,Doble Proposito,DR160X,2026,2026-12,53999,2500,51499,Galgo
 Suzuki,Japonesas,Street,EN125-2A,2026,2026-11,40000,0,40000,Sitio oficial
+Suzuki,Japonesas,Street,EN125-2A,2026,2026-12,40000,0,40000,Galgo
 Suzuki,Japonesas,Street,GN125F,2026,2026-11,41000,0,41000,Sitio oficial
+Suzuki,Japonesas,Street,GN125F,2026,2026-12,40999,8700,32299,Galgo
 Suzuki,Japonesas,Deportivas,GSX-8R,2025,2026-11,240000,0,240000,Sitio oficial
+Suzuki,Japonesas,Deportivas,GSX-8R,2026,2026-12,240000,35000,205000,Galgo
 Suzuki,Japonesas,Deportivas,GSX-8S,2025,2026-11,220000,0,220000,Sitio oficial
+Suzuki,Japonesas,Deportivas,GSX-8S,2026,2026-12,220000,20000,200000,Galgo
 Suzuki,Japonesas,Super Deportivas,GSX-R1000,2023,2026-11,364990,0,364990,Sitio oficial
+Suzuki,Japonesas,Super Deportivas,GSX-R1000,2026,2026-12,364990,0,364990,Galgo
 Suzuki,Japonesas,Super Deportivas,GSX-R1000R,2023,2026-11,466000,0,466000,Sitio oficial
 Suzuki,Japonesas,Super Deportivas,GSX-R600,2026,2026-11,266000,0,266000,Sitio oficial
+Suzuki,Japonesas,Super Deportivas,GSX-R600,2026,2026-12,266000,0,266000,Galgo
 Suzuki,Japonesas,Super Deportivas,GSX-R750,2024,2026-11,298990,0,298990,Sitio oficial
+Suzuki,Japonesas,Deportivas,Gixxer 150,2026,2026-12,61999,10700,51299,Galgo
 Suzuki,Japonesas,Deportivas,Gixxer 150,2027,2026-11,62000,0,62000,Sitio oficial
+Suzuki,Japonesas,Deportivas,Gixxer 250 ABS,2026,2026-12,90000,5000,85000,Galgo
 Suzuki,Japonesas,Deportivas,Gixxer 250 ABS,2027,2026-11,90000,0,90000,Sitio oficial
+Suzuki,Japonesas,Deportivas,Gixxer SF,2026,2026-12,68000,0,68000,Galgo
 Suzuki,Japonesas,Deportivas,Gixxer SF,2027,2026-11,68000,0,68000,Sitio oficial
+Suzuki,Japonesas,Deportivas,Gixxer SF 250,2026,2026-12,96999,0,96999,Galgo
 Suzuki,Japonesas,Deportivas,Gixxer SF 250,2027,2026-11,97000,0,97000,Sitio oficial
 Suzuki,Japonesas,Super Deportivas,HAYABUSA,2026,2026-11,469490,0,469490,Sitio oficial
+Suzuki,Japonesas,Super Deportivas,HAYABUSA,2026,2026-12,439900,0,439900,Galgo
 Suzuki,Japonesas,Trabajo,HURACAN,2026,2026-11,40000,0,40000,Sitio oficial
+Suzuki,Japonesas,Trabajo,HURACAN,2026,2026-12,39999,6000,33999,Galgo
 Suzuki,Japonesas,ATV,KINGQUAD 400,2023,2026-11,199400,0,199400,Sitio oficial
 Suzuki,Japonesas,ATV,KINGQUAD 500,2023,2026-11,273000,0,273000,Sitio oficial
 Suzuki,Japonesas,ATV,KINGQUAD 750,2023,2026-11,299000,0,299000,Sitio oficial
 Suzuki,Japonesas,Crucero,M109R,2023,2026-11,322000,0,322000,Sitio oficial
 Suzuki,Japonesas,Doble Proposito,V-STROM 1050DE,2023,2026-11,341000,0,341000,Sitio oficial
+Suzuki,Japonesas,Doble Proposito,V-STROM 1050XT,2026,2026-12,341000,0,341000,Galgo
 Suzuki,Japonesas,Doble Proposito,V-STROM 160,2026,2026-11,65000,0,65000,Sitio oficial
+Suzuki,Japonesas,Doble Proposito,V-STROM 160,2026,2026-12,64999,0,64999,Galgo
+Suzuki,Japonesas,Doble Proposito,V-STROM 250SX,2026,2026-12,115000,8000,107000,Galgo
 Suzuki,Japonesas,Doble Proposito,V-STROM 250SX,2027,2026-11,115000,0,115000,Sitio oficial
 Suzuki,Japonesas,Doble Proposito,V-STROM 800 DE,2026,2026-11,255000,0,255000,Sitio oficial
+Suzuki,Japonesas,Doble Proposito,V-STROM 800 DE,2026,2026-12,255000,0,255000,Galgo
 Vento,Otras marcas,Doble Proposito,Alpina 300,2026,2026-11,61999,15000,46999,Sitio oficial
 Vento,Otras marcas,ATV,Astro 150,2026,2026-11,34999,7000,27999,Sitio oficial
 Vento,Otras marcas,Scooter,Atom 170,2026,2026-11,28999,9000,19999,Sitio oficial
@@ -359,55 +615,120 @@ Vento,Otras marcas,Doble Proposito,Xplor 220 3.0,2026,2026-11,31999,6000,25999,S
 Vento,Otras marcas,Trabajo,Xpress Sport 170,2026,2026-11,24999,5500,19499,Sitio oficial
 Vento,Otras marcas,ATV,Yuma 250,2026,2026-11,67999,16000,51999,Sitio oficial
 Yamaha,Japonesas,Trabajo,Crypton T115 FI,2026,2026-11,35999,0,35999,Sitio oficial
+Yamaha,Japonesas,Trabajo,Crypton T115 FI,2026,2026-12,35999,0,35999,Sitio oficial
 Yamaha,Japonesas,Street,FZ V.3.0 (FZN150),2026,2026-11,62999,0,62999,Sitio oficial
+Yamaha,Japonesas,Street,FZ V.3.0 (FZN150),2026,2026-12,62999,0,62999,Sitio oficial
 Yamaha,Japonesas,Street,FZ25 ABS,2026,2026-11,89999,0,89999,Sitio oficial
+Yamaha,Japonesas,Street,FZ25 ABS,2026,2026-12,89999,0,89999,Sitio oficial
 Yamaha,Japonesas,Street,FZS FI 2.0 (FZN150D),2026,2026-11,54999,0,54999,Sitio oficial
+Yamaha,Japonesas,Street,FZS FI 2.0 (FZN150D),2026,2026-12,54999,0,54999,Sitio oficial
 Yamaha,Japonesas,Street,FZS FI 4.0 (FZN150D-A),2026,2026-11,67999,0,67999,Sitio oficial
+Yamaha,Japonesas,Street,FZS FI 4.0 (FZN150D-A),2026,2026-12,67999,0,67999,Sitio oficial
 Yamaha,Japonesas,Scooter,Fascino,2025,2026-11,46999,2000,44999,Sitio oficial
+Yamaha,Japonesas,Scooter,Fascino,2025,2026-12,46999,2000,44999,Sitio oficial
 Yamaha,Japonesas,ATV,Grizzly 700,2026,2026-11,309999,0,309999,Sitio oficial
+Yamaha,Japonesas,ATV,Grizzly 700,2026,2026-12,309999,0,309999,Sitio oficial
 Yamaha,Japonesas,ATV,KODIAK 450,2026,2026-11,219999,25000,194999,Sitio oficial
+Yamaha,Japonesas,ATV,KODIAK 450,2026,2026-12,219999,25000,194999,Sitio oficial
 Yamaha,Japonesas,ATV,KODIAK 450,2027,2026-11,224999,25000,199999,Sitio oficial
+Yamaha,Japonesas,ATV,KODIAK 450,2027,2026-12,224999,25000,199999,Sitio oficial
+Yamaha,Japonesas,Deportivas,MT-03,2025,2026-12,155999,0,155999,Sitio oficial
 Yamaha,Japonesas,Deportivas,MT-03,2026,2026-11,156999,0,156999,Sitio oficial
+Yamaha,Japonesas,Deportivas,MT-03,2026,2026-12,156999,0,156999,Sitio oficial
 Yamaha,Japonesas,Deportivas,MT-07,2025,2026-11,259999,0,259999,Sitio oficial
+Yamaha,Japonesas,Deportivas,MT-07,2025,2026-12,259999,0,259999,Sitio oficial
+Yamaha,Japonesas,Deportivas,MT-09,2025,2026-12,304999,0,304999,Sitio oficial
 Yamaha,Japonesas,Deportivas,MT-09,2026,2026-11,309999,0,309999,Sitio oficial
+Yamaha,Japonesas,Deportivas,MT-09,2026,2026-12,309999,0,309999,Sitio oficial
 Yamaha,Japonesas,Deportivas,MT-15,2026,2026-11,97999,0,97999,Sitio oficial
+Yamaha,Japonesas,Deportivas,MT-15,2026,2026-12,97999,0,97999,Sitio oficial
 Yamaha,Japonesas,Scooter,N-MAX TECH MAX,2026,2026-11,104999,0,104999,Sitio oficial
+Yamaha,Japonesas,Scooter,N-MAX TECH MAX,2026,2026-12,104999,0,104999,Sitio oficial
+Yamaha,Japonesas,Scooter,NMAX,2025,2026-12,99499,0,99499,Sitio oficial
 Yamaha,Japonesas,Scooter,NMAX,2026,2026-11,99999,0,99999,Sitio oficial
+Yamaha,Japonesas,Scooter,NMAX,2026,2026-12,99999,0,99999,Sitio oficial
 Yamaha,Japonesas,Off Road,PW50,2026,2026-11,56999,0,56999,Sitio oficial
+Yamaha,Japonesas,Off Road,PW50,2026,2026-12,56999,0,56999,Sitio oficial
 Yamaha,Japonesas,ATV,Raptor 110R,2026,2026-11,89999,0,89999,Sitio oficial
+Yamaha,Japonesas,ATV,Raptor 110R,2026,2026-12,89999,0,89999,Sitio oficial
+Yamaha,Japonesas,Scooter,Ray ZR,2025,2026-12,39999,4500,35499,Sitio oficial
 Yamaha,Japonesas,Scooter,Ray ZR,2026,2026-11,39999,2000,37999,Sitio oficial
+Yamaha,Japonesas,Scooter,Ray ZR,2026,2026-12,39999,2000,37999,Sitio oficial
 Yamaha,Japonesas,Scooter,Ray ZR,2027,2026-11,39999,1000,38999,Sitio oficial
+Yamaha,Japonesas,Scooter,Ray ZR,2027,2026-12,39999,1000,38999,Sitio oficial
+Yamaha,Japonesas,Scooter,Ray ZR FI 125,2025,2026-12,54499,0,54499,Sitio oficial
 Yamaha,Japonesas,Scooter,Ray ZR FI 125,2026,2026-11,54999,3000,51999,Sitio oficial
+Yamaha,Japonesas,Scooter,Ray ZR FI 125,2026,2026-12,54999,3000,51999,Sitio oficial
+Yamaha,Japonesas,Scooter,T-MAX TECH MAX,2025,2026-12,365999,40000,325999,Sitio oficial
 Yamaha,Japonesas,Scooter,T-MAX TECH MAX,2026,2026-11,367999,0,367999,Sitio oficial
+Yamaha,Japonesas,Scooter,T-MAX TECH MAX,2026,2026-12,367999,0,367999,Sitio oficial
 Yamaha,Japonesas,Scooter,X-MAX TECH MAX,2026,2026-11,169999,0,169999,Sitio oficial
+Yamaha,Japonesas,Scooter,X-MAX TECH MAX,2026,2026-12,169999,0,169999,Sitio oficial
+Yamaha,Japonesas,Scooter,XMAX,2025,2026-12,161999,0,161999,Sitio oficial
 Yamaha,Japonesas,Scooter,XMAX,2026,2026-11,163999,0,163999,Sitio oficial
+Yamaha,Japonesas,Scooter,XMAX,2026,2026-12,163999,0,163999,Sitio oficial
 Yamaha,Japonesas,Doble Proposito,XT1200Z,2024,2026-11,419999,0,419999,Sitio oficial
+Yamaha,Japonesas,Doble Proposito,XT1200Z,2024,2026-12,419999,0,419999,Sitio oficial
 Yamaha,Japonesas,Doble Proposito,XT700,2026,2026-11,339999,0,339999,Sitio oficial
+Yamaha,Japonesas,Doble Proposito,XT700,2026,2026-12,339999,0,339999,Sitio oficial
 Yamaha,Japonesas,Doble Proposito,XT700,2027,2026-11,343999,0,343999,Sitio oficial
+Yamaha,Japonesas,Doble Proposito,XT700,2027,2026-12,343999,0,343999,Sitio oficial
 Yamaha,Japonesas,Doble Proposito,XTZ125,2026,2026-11,50499,1500,48999,Sitio oficial
+Yamaha,Japonesas,Doble Proposito,XTZ125,2026,2026-12,50499,1500,48999,Sitio oficial
 Yamaha,Japonesas,Doble Proposito,XTZ125,2027,2026-11,50499,1500,48999,Sitio oficial
+Yamaha,Japonesas,Doble Proposito,XTZ125,2027,2026-12,50499,1500,48999,Sitio oficial
 Yamaha,Japonesas,Doble Proposito,XTZ150,2026,2026-11,69999,3000,66999,Sitio oficial
+Yamaha,Japonesas,Doble Proposito,XTZ150,2026,2026-12,69999,3000,66999,Sitio oficial
 Yamaha,Japonesas,Doble Proposito,XTZ150,2027,2026-11,69999,3000,66999,Sitio oficial
+Yamaha,Japonesas,Doble Proposito,XTZ150,2027,2026-12,69999,3000,66999,Sitio oficial
 Yamaha,Japonesas,Trabajo,YB125,2026,2026-11,37999,0,37999,Sitio oficial
+Yamaha,Japonesas,Trabajo,YB125,2026,2026-12,37999,0,37999,Sitio oficial
 Yamaha,Japonesas,Trabajo,YBR125C,2026,2026-11,38999,2000,36999,Sitio oficial
+Yamaha,Japonesas,Trabajo,YBR125C,2026,2026-12,38999,2000,36999,Sitio oficial
+Yamaha,Japonesas,Doble Proposito,YBR125EG,2025,2026-12,48499,2000,46499,Sitio oficial
 Yamaha,Japonesas,Doble Proposito,YBR125EG,2026,2026-11,48999,2000,46999,Sitio oficial
+Yamaha,Japonesas,Doble Proposito,YBR125EG,2026,2026-12,48999,2000,46999,Sitio oficial
 Yamaha,Japonesas,ATV,YFM700G Grizzly EPS SE,2025,2026-11,309999,20000,289999,Sitio oficial
+Yamaha,Japonesas,ATV,YFM700G Grizzly EPS SE,2025,2026-12,309999,20000,289999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ 125 70 Aniversario,2026,2026-11,193999,0,193999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ 125 70 Aniversario,2026,2026-12,193999,0,193999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ 250 F 70 Aniversario,2026,2026-11,229999,0,229999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ 250 F 70 Aniversario,2026,2026-12,229999,0,229999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ 450 F 70 Aniversario,2026,2026-11,234999,0,234999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ 450 F 70 Aniversario,2026,2026-12,234999,0,234999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ125,2026,2026-11,188999,0,188999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ125,2026,2026-12,188999,0,188999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ125,2027,2026-11,189999,0,189999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ125,2027,2026-12,189999,0,189999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ250F,2027,2026-11,229999,0,229999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ250F,2027,2026-12,229999,0,229999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ250FX,2025,2026-11,229999,40000,189999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ250FX,2025,2026-12,229999,40000,189999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ450F,2026,2026-11,229999,0,229999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ450F,2026,2026-12,229999,0,229999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ450F,2027,2026-11,234999,0,234999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ450F,2027,2026-12,234999,0,234999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ450FX,2025,2026-12,229999,20000,209999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ450FX,2026,2026-11,239999,0,239999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ450FX,2026,2026-12,239999,0,239999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ65,2026,2026-11,120999,0,120999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ65,2026,2026-12,120999,0,120999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ65,2027,2026-11,120999,0,120999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ65,2027,2026-12,120999,0,120999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ85,2026,2026-11,141999,0,141999,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ85,2026,2026-12,141999,0,141999,Sitio oficial
 Yamaha,Japonesas,Off Road,YZ85,2027,2026-11,142499,0,142499,Sitio oficial
+Yamaha,Japonesas,Off Road,YZ85,2027,2026-12,142499,0,142499,Sitio oficial
 Yamaha,Japonesas,Super Deportivas,YZF-R1,2026,2026-11,539999,0,539999,Sitio oficial
+Yamaha,Japonesas,Super Deportivas,YZF-R1,2026,2026-12,539999,0,539999,Sitio oficial
+Yamaha,Japonesas,Super Deportivas,YZF-R15 V.4.0,2025,2026-12,101999,12000,89999,Sitio oficial
 Yamaha,Japonesas,Super Deportivas,YZF-R15 V.4.0,2026,2026-11,102999,0,102999,Sitio oficial
+Yamaha,Japonesas,Super Deportivas,YZF-R15 V.4.0,2026,2026-12,102999,0,102999,Sitio oficial
 Yamaha,Japonesas,Super Deportivas,YZF-R3,2026,2026-11,159999,0,159999,Sitio oficial
+Yamaha,Japonesas,Super Deportivas,YZF-R3,2026,2026-12,159999,0,159999,Sitio oficial
+Yamaha,Japonesas,Super Deportivas,YZF-R7,2025,2026-12,272999,15000,257999,Sitio oficial
 Yamaha,Japonesas,Super Deportivas,YZF-R7,2026,2026-11,274999,15000,259999,Sitio oficial
+Yamaha,Japonesas,Super Deportivas,YZF-R7,2026,2026-12,274999,15000,259999,Sitio oficial
+Yamaha,Japonesas,Super Deportivas,YZF-R9,2025,2026-12,349999,30000,319999,Sitio oficial
 Yamaha,Japonesas,Super Deportivas,YZF-R9,2026,2026-11,359999,30000,329999,Sitio oficial
+Yamaha,Japonesas,Super Deportivas,YZF-R9,2026,2026-12,359999,30000,329999,Sitio oficial
