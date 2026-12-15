@@ -201,6 +201,12 @@ html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); fon
       </label>
       <label class="pm-check"><input type="checkbox" class="pm-vig"> Solo modelos con precio vigente</label>
     </div>
+    <div class="pm-range" id="rango-precio-cat">
+      <div class="pm-range-head">Rango de precio (precio final actual)
+        <button type="button" class="pm-crange-reset">Quitar rango</button>
+      </div>
+      <div data-draw="price-range-cat" data-source="resumen_modelos">—</div>
+    </div>
     <div class="pm-brands" data-draw="brands" data-source="resumen_modelos" aria-label="Marcas">—</div>
 
     <div class="pm-card" id="grafica-categoria">
@@ -672,7 +678,8 @@ dash.calc('resumen', {
     if (g.status !== 'ok') return null;
     const p = dash.params();
     const cat = p.cat ?? 'Scooter';
-    return g.data.filter((r) => (cat === 'Todas' || r.categoria === cat) && P.grupoOk(r) && (p.vigentes === false || r.precio_actual != null));
+    const cr = P.catRange ? P.catRange() : null;
+    return g.data.filter((r) => (cat === 'Todas' || r.categoria === cat) && P.grupoOk(r) && (p.vigentes === false || r.precio_actual != null) && (!cr || !cr.active || (r.precio_actual != null && r.precio_actual >= cr.a && r.precio_actual <= cr.b)));
   };
 
   dash.draw('sel-cat', (sel) => {
@@ -727,6 +734,57 @@ dash.calc('resumen', {
         P.td(P.mesStr(r.ultimo_mes_con_precio), 'pm-num pm-muted'));
       return tr;
     }));
+  });
+
+  // ---------- Rango de precio (pestaña categoría) ----------
+  P.catRange = () => {
+    const g = dash.data('resumen_modelos');
+    if (g.status !== 'ok') return null;
+    const p = dash.params();
+    const cat = p.cat ?? 'Scooter';
+    const vals = g.data.filter((r) => (cat === 'Todas' || r.categoria === cat) && P.grupoOk(r) && r.precio_actual != null).map((r) => r.precio_actual);
+    if (!vals.length) return null;
+    const step = 500;
+    const lo = Math.floor(d3.min(vals) / step) * step, hi = Math.ceil(d3.max(vals) / step) * step;
+    const clamp = (x) => Math.min(hi, Math.max(lo, x));
+    const key = cat + '|' + (p.grupo ?? 'todas') + '|' + (p.anio ?? 'todos');
+    if (p.ckey === key && p.cmin != null && p.cmax != null) return { lo, hi, step, a: clamp(+p.cmin), b: clamp(+p.cmax), active: true, key };
+    return { lo, hi, step, a: lo, b: hi, active: false, key };
+  };
+  document.querySelectorAll('.pm-crange-reset').forEach((b) => b.addEventListener('click', () => { P.hidden.clear(); dash.setParams({ ckey: null, cmin: null, cmax: null }); }));
+
+  dash.draw('price-range-cat', (el) => {
+    const g = P.catRange();
+    if (!g) { el.replaceChildren(); el.textContent = '—'; return; }
+    if (!el.querySelector('.pm-range-bar')) {
+      el.replaceChildren();
+      const val = document.createElement('div'); val.className = 'pm-range-val';
+      const track = document.createElement('div'); track.className = 'pm-range-track';
+      const bar = document.createElement('div'); bar.className = 'pm-range-bar';
+      const fill = document.createElement('div'); fill.className = 'pm-range-fill'; fill.style.background = dash.colors[0]; bar.append(fill);
+      const mk = (cls, label) => { const i = document.createElement('input'); i.type = 'range'; i.className = cls; i.setAttribute('aria-label', label); return i; };
+      const imin = mk('pm-pmin', 'Precio mínimo'), imax = mk('pm-pmax', 'Precio máximo');
+      track.append(bar, imin, imax);
+      const ends = document.createElement('div'); ends.className = 'pm-range-ends';
+      ends.append(document.createElement('span'), document.createElement('span'));
+      el.append(val, track, ends);
+      const live = (who) => {
+        if (+imin.value > +imax.value) { if (who === imin) imin.value = imax.value; else imax.value = imin.value; }
+        P.paintRange(el, +imin.value, +imax.value, true);
+      };
+      const commit = () => { P.hidden.clear(); dash.setParams({ ckey: el._key, cmin: +imin.value, cmax: +imax.value }); };
+      imin.addEventListener('input', () => live(imin));
+      imax.addEventListener('input', () => live(imax));
+      imin.addEventListener('change', commit);
+      imax.addEventListener('change', commit);
+    }
+    el._key = g.key; el._lo = g.lo; el._hi = g.hi;
+    el.querySelectorAll('input[type=range]').forEach((i) => { i.min = g.lo; i.max = g.hi; i.step = g.step; });
+    el.querySelector('.pm-pmin').value = g.a;
+    el.querySelector('.pm-pmax').value = g.b;
+    const [e1, e2] = el.querySelectorAll('.pm-range-ends span');
+    e1.textContent = P.money(g.lo); e2.textContent = P.money(g.hi);
+    P.paintRange(el, g.a, g.b, g.active);
   });
 
   // ---------- Pestaña: modelo vs. competencia ----------
