@@ -212,6 +212,7 @@ html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); fon
         <table class="pm-table" data-source="resumen_modelos" data-row-key="marca,modelo" data-sort-table="cat">
           <thead><tr>
             <th data-field="marca"><button data-sort="marca">Marca</button></th>
+            <th data-field="categoria"><button data-sort="categoria">Categoría</button></th>
             <th data-field="modelo"><button data-sort="modelo">Modelo</button></th>
             <th data-field="anio_modelo" class="pm-num"><button data-sort="anio_modelo">Año</button></th>
             <th data-field="fuente"><button data-sort="fuente">Fuente</button></th>
@@ -663,16 +664,16 @@ dash.calc('resumen', {
     if (g.status !== 'ok') return null;
     const p = dash.params();
     const cat = p.cat ?? 'Scooter';
-    return g.data.filter((r) => r.categoria === cat && P.grupoOk(r) && (p.vigentes === false || r.precio_actual != null));
+    return g.data.filter((r) => (cat === 'Todas' || r.categoria === cat) && P.grupoOk(r) && (p.vigentes === false || r.precio_actual != null));
   };
 
   dash.draw('sel-cat', (sel) => {
     const g = dash.data('resumen_modelos');
     if (g.status !== 'ok') { sel.replaceChildren(); return; }
     const cats = d3.rollups(g.data.filter(P.grupoOk), (v) => v.length, (r) => r.categoria).sort((a, b) => b[1] - a[1]).map((d) => d[0]);
-    sel.replaceChildren(...cats.map((c) => new Option(c, c)));
+    sel.replaceChildren(new Option('Todas', 'Todas'), ...cats.map((c) => new Option(c, c)));
     sel.value = dash.params().cat ?? 'Scooter';
-    if (!cats.includes(sel.value) && cats.length) sel.value = cats[0];
+    if (sel.value !== 'Todas' && !cats.includes(sel.value) && cats.length) sel.value = cats[0];
     sel.onchange = () => { P.hidden.clear(); dash.setParams({ cat: sel.value }); };
   });
 
@@ -710,7 +711,7 @@ dash.calc('resumen', {
     const shown = P.sorted(rows.filter((r) => !P.off.has(r.marca)), 'cat');
     tb.replaceChildren(...shown.map((r) => {
       const tr = document.createElement('tr'); tr.dataset.key = P.key(r.marca, r.modelo);
-      tr.append(P.td(r.marca), P.td(r.modelo), P.td(r.anio_modelo ?? '—', 'pm-num'), P.td(r.fuente ?? '—', 'pm-muted'), P.td(P.money(r.precio_actual), 'pm-num'),
+      tr.append(P.td(r.marca), P.td(r.categoria), P.td(r.modelo), P.td(r.anio_modelo ?? '—', 'pm-num'), P.td(r.fuente ?? '—', 'pm-muted'), P.td(P.money(r.precio_actual), 'pm-num'),
         P.td(r.bono_actual > 0 ? P.money(r.bono_actual) : '—', 'pm-num'),
         P.td(P.pct(r.cambio_mes_pct), 'pm-num ' + P.pctClass(r.cambio_mes_pct)),
         P.td(P.money(r.precio_hace_12m), 'pm-num'),
