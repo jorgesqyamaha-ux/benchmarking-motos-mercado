@@ -40,13 +40,15 @@ Bajaj,Otras marcas,Deportivas,Dominar 250,249
 Bajaj,Otras marcas,Deportivas,Dominar 400,373
 Bajaj,Otras marcas,Deportivas,Dominar 400 4E,373
 Bajaj,Otras marcas,Deportivas,Dominar 400 TE,373
+Bajaj,Otras marcas,Street,PULSAR F250,249
+Bajaj,Otras marcas,Street,PULSAR NS400 Z,373
+Bajaj,Otras marcas,Street,PULSAR RS200,199
 Bajaj,Otras marcas,Trabajo,Platina 100,102
 Bajaj,Otras marcas,Trabajo,Platina 125,125
 Bajaj,Otras marcas,Trabajo,Pulsar 125 NS,125
 Bajaj,Otras marcas,Street,Pulsar 150,149
 Bajaj,Otras marcas,Deportivas,Pulsar 200 NS,199
 Bajaj,Otras marcas,Street,Pulsar F 250,249
-Bajaj,Otras marcas,Street,PULSAR F250,249
 Bajaj,Otras marcas,Street,Pulsar LS 125,125
 Bajaj,Otras marcas,Street,Pulsar N 125,125
 Bajaj,Otras marcas,Street,Pulsar N 125 Carburada,125
@@ -57,8 +59,6 @@ Bajaj,Otras marcas,Street,Pulsar N 250 FI,249
 Bajaj,Otras marcas,Street,Pulsar NS 160,160
 Bajaj,Otras marcas,Street,Pulsar NS 200,199
 Bajaj,Otras marcas,Street,Pulsar NS 200 FI ABS,199
-Bajaj,Otras marcas,Street,PULSAR NS400 Z,373
-Bajaj,Otras marcas,Street,PULSAR RS200,199
 CFMOTO,Otras marcas,Scooter,150 AURA,150
 CFMOTO,Otras marcas,Scooter,150SC,149
 CFMOTO,Otras marcas,Crucero,250CL-C,249
@@ -108,6 +108,7 @@ Honda,Japonesas,Crucero,CB350 H'NESS,348
 Honda,Japonesas,Deportivas,CB650R,649
 Honda,Japonesas,Deportivas,CB650R E-CLUTCH,649
 Honda,Japonesas,Deportivas,CB750,755
+Honda,Japonesas,Deportivas,CB750 E-CLUTCH,755
 Honda,Japonesas,Deportivas,CBF125 Twister,124
 Honda,Japonesas,Trabajo,CBF150S,149
 Honda,Japonesas,Deportivas,CBF160 Invicta,162
@@ -132,6 +133,7 @@ Honda,Japonesas,Off Road,CRF125F,125
 Honda,Japonesas,Off Road,CRF125FB Big Wheel,125
 Honda,Japonesas,Off Road,CRF250F,249
 Honda,Japonesas,Off Road,CRF250R,249
+Honda,Japonesas,Off Road,CRF300F,293
 Honda,Japonesas,Off Road,CRF50F,49
 Honda,Japonesas,Scooter,Cruising 125,125
 Honda,Japonesas,Scooter,Dio 110,109
@@ -139,12 +141,15 @@ Honda,Japonesas,Scooter,Dio 125,124
 Honda,Japonesas,Scooter,Elite,
 Honda,Japonesas,Trabajo,GL150 Cargo,149
 Honda,Japonesas,Trabajo,GL150 DS,149
+Honda,Japonesas,Crucero,GL1800 Gold Wing,1833
 Honda,Japonesas,Scooter,MONKEY 125,124
 Honda,Japonesas,Scooter,NAVI,109
+Honda,Japonesas,Scooter,NAVI Stripe Edición Especial,109
 Honda,Japonesas,Doble Proposito,NC750XA,745
 Honda,Japonesas,Doble Proposito,NC750XD,745
 Honda,Japonesas,Doble Proposito,NT1100A,1084
 Honda,Japonesas,Doble Proposito,NT1100D,1084
+Honda,Japonesas,Doble Proposito,NT1100DE,1084
 Honda,Japonesas,Doble Proposito,NX 500,471
 Honda,Japonesas,Doble Proposito,NX190,184
 Honda,Japonesas,Doble Proposito,NX500 E-CLUTCH,471
@@ -156,6 +161,7 @@ Honda,Japonesas,Side By Side,TALON 10004XD,999
 Honda,Japonesas,Side By Side,TALON 1000X,999
 Honda,Japonesas,Side By Side,TALON 1000X 4,999
 Honda,Japonesas,Doble Proposito,TRANSALP,755
+Honda,Japonesas,Doble Proposito,TRANSALP E-CLUTCH,755
 Honda,Japonesas,ATV,TRX250TM,229
 Honda,Japonesas,ATV,TRX250X,229
 Honda,Japonesas,ATV,TRX420FE,420
@@ -168,10 +174,12 @@ Honda,Japonesas,ATV,TRX520FA7,518
 Honda,Japonesas,ATV,TRX520FE,518
 Honda,Japonesas,ATV,TRX520FM,518
 Honda,Japonesas,ATV,TRX520FM2,518
+Honda,Japonesas,ATV,TRX520FM6,518
 Honda,Japonesas,ATV,TRX520FM6A,518
 Honda,Japonesas,ATV,TRX520FMA,518
 Honda,Japonesas,ATV,TRX680FA,675
 Honda,Japonesas,ATV,TRX700FA,675
+Honda,Japonesas,ATV,TRX700FA-5,686
 Honda,Japonesas,Scooter,Wave 110,109
 Honda,Japonesas,Doble Proposito,XR150LE,150
 Honda,Japonesas,Doble Proposito,XR190L,184
@@ -203,7 +211,6 @@ Italika,Otras marcas,Doble Proposito,DM150,150
 Italika,Otras marcas,Doble Proposito,DM200,200
 Italika,Otras marcas,Doble Proposito,DM250,250
 Italika,Otras marcas,Doble Proposito,DM300,
-Italika,Otras marcas,Scooter,Drag STR 180,180
 Italika,Otras marcas,Scooter,DS150,150
 Italika,Otras marcas,Scooter,DS150G,150
 Italika,Otras marcas,Trabajo,DT110 Delivery,110
@@ -212,7 +219,7 @@ Italika,Otras marcas,Trabajo,DT125 Sport,125
 Italika,Otras marcas,Trabajo,DT150 Clásica,150
 Italika,Otras marcas,Trabajo,DT150 Delivery,150
 Italika,Otras marcas,Trabajo,DT150 Sport,150
-Italika,Otras marcas,Crucero,Firebird 300,300
+Italika,Otras marcas,Scooter,Drag STR 180,180
 Italika,Otras marcas,Trabajo,FT125,125
 Italika,Otras marcas,Trabajo,FT125 TS,125
 Italika,Otras marcas,Trabajo,FT150,150
@@ -224,9 +231,12 @@ Italika,Otras marcas,Trabajo,FT180 TS,180
 Italika,Otras marcas,Trabajo,FT200,
 Italika,Otras marcas,Trabajo,FT200 GTS,200
 Italika,Otras marcas,Trabajo,FT250 GTS,250
+Italika,Otras marcas,Crucero,Firebird 300,300
 Italika,Otras marcas,Scooter,Italika Bit 150,150
 Italika,Otras marcas,Scooter,Modena 150,150
 Italika,Otras marcas,Scooter,Modena 175,175
+Italika,Otras marcas,Street,Morbidelli F200,200
+Italika,Otras marcas,Deportivas,Morbidelli F352,350
 Italika,Otras marcas,Street,Morbidelli NZ250,
 Italika,Otras marcas,Doble Proposito,Morbidelli T250X,
 Italika,Otras marcas,Crucero,RC125,125
@@ -240,6 +250,7 @@ Italika,Otras marcas,Crucero,TC 250,250
 Italika,Otras marcas,Crucero,TC300,
 Italika,Otras marcas,Trabajo,Titan,
 Italika,Otras marcas,Doble Proposito,V200 adventure,200
+Italika,Otras marcas,Doble Proposito,VX250,250
 Italika,Otras marcas,Scooter,Vitalia 150,150
 Italika,Otras marcas,Electrica,Voltium Cyti,
 Italika,Otras marcas,Electrica,Voltium Gravity,
@@ -249,7 +260,6 @@ Italika,Otras marcas,Deportivas,Vort-X 200,200
 Italika,Otras marcas,Deportivas,Vort-X 250,250
 Italika,Otras marcas,Deportivas,Vort-X 300,300
 Italika,Otras marcas,Deportivas,Vort-X 300R,300
-Italika,Otras marcas,Doble Proposito,VX250,250
 Italika,Otras marcas,Scooter,W150,150
 Italika,Otras marcas,Scooter,WS150 Sport,150
 Italika,Otras marcas,Scooter,WS175 Sport,175
@@ -284,8 +294,8 @@ KTM,Otras marcas,Deportivas,KTM 890R Duke,889
 KTM,Otras marcas,Deportivas,KTM 990 Duke,947
 KTM,Otras marcas,Super Deportivas,KTM RC200,199
 KTM,Otras marcas,Super Deportivas,KTM RC390,373
-Kawasaki,Japonesas,ATV,Brute Force 300,271
 Kawasaki,Japonesas,ATV,BRUTE FORCE 450 4x4,443
+Kawasaki,Japonesas,ATV,Brute Force 300,271
 Kawasaki,Japonesas,ATV,Brute Force 750 4X4,749
 Kawasaki,Japonesas,Crucero,Eliminator ABS,451
 Kawasaki,Japonesas,Crucero,Eliminator SE ABS,451
@@ -307,35 +317,35 @@ Kawasaki,Japonesas,Off Road,KX450X,449
 Kawasaki,Japonesas,Off Road,KX65,64
 Kawasaki,Japonesas,Off Road,KX85,84
 Kawasaki,Japonesas,Off Road,KX85L,84
-Kawasaki,Japonesas,Super Deportivas,Ninja 1100 SX,1099
 Kawasaki,Japonesas,Super Deportivas,NINJA 1100SX SE ABS,1099
 Kawasaki,Japonesas,Super Deportivas,NINJA 300 ABS,296
-Kawasaki,Japonesas,Super Deportivas,Ninja 400 ABS,399
-Kawasaki,Japonesas,Super Deportivas,Ninja 500 ABS,451
 Kawasaki,Japonesas,Super Deportivas,NINJA 500 SE ABS,451
 Kawasaki,Japonesas,Super Deportivas,NINJA 650,649
-Kawasaki,Japonesas,Super Deportivas,Ninja 650 ABS,649
-Kawasaki,Japonesas,Super Deportivas,Ninja H2 ABS,998
 Kawasaki,Japonesas,Super Deportivas,NINJA H2 CARBON ABS,998
 Kawasaki,Japonesas,Super Deportivas,NINJA H2 SX SE ABS,998
 Kawasaki,Japonesas,Super Deportivas,NINJA H2R ABS,998
-Kawasaki,Japonesas,Super Deportivas,Ninja ZX-10R ABS,998
 Kawasaki,Japonesas,Super Deportivas,NINJA ZX-10R KRT EDITION,
-Kawasaki,Japonesas,Super Deportivas,Ninja ZX-14R,1441
 Kawasaki,Japonesas,Super Deportivas,NINJA ZX-4R ABS,399
 Kawasaki,Japonesas,Super Deportivas,NINJA ZX-4RR ABS,399
+Kawasaki,Japonesas,Super Deportivas,Ninja 1100 SX,1099
+Kawasaki,Japonesas,Super Deportivas,Ninja 400 ABS,399
+Kawasaki,Japonesas,Super Deportivas,Ninja 500 ABS,451
+Kawasaki,Japonesas,Super Deportivas,Ninja 650 ABS,649
+Kawasaki,Japonesas,Super Deportivas,Ninja H2 ABS,998
+Kawasaki,Japonesas,Super Deportivas,Ninja ZX-10R ABS,998
+Kawasaki,Japonesas,Super Deportivas,Ninja ZX-14R,1441
 Kawasaki,Japonesas,Super Deportivas,Ninja ZX-6R ABS,636
 Kawasaki,Japonesas,Side By Side,TERYX 4 H2,999
 Kawasaki,Japonesas,Side By Side,TERYX 5 H2,999
 Kawasaki,Japonesas,Side By Side,TERYX KRX 1000,999
 Kawasaki,Japonesas,Side By Side,TERYX KRX4 1000,999
+Kawasaki,Japonesas,Doble Proposito,VERSYS-X 300 TOURING ABS,296
+Kawasaki,Japonesas,Crucero,VULCAN S,649
 Kawasaki,Japonesas,Doble Proposito,Versys 1000 SE,1099
 Kawasaki,Japonesas,Doble Proposito,Versys 650 ABS,649
 Kawasaki,Japonesas,Doble Proposito,Versys-X 300,296
-Kawasaki,Japonesas,Doble Proposito,VERSYS-X 300 TOURING ABS,296
 Kawasaki,Japonesas,Crucero,Vulcan 900 Classic,903
 Kawasaki,Japonesas,Crucero,Vulcan 900 Custom,903
-Kawasaki,Japonesas,Crucero,VULCAN S,649
 Kawasaki,Japonesas,Street,W175 LTD,177
 Kawasaki,Japonesas,Deportivas,Z H2,998
 Kawasaki,Japonesas,Deportivas,Z1100 SE ABS,1099
@@ -350,8 +360,8 @@ Kawasaki,Japonesas,Deportivas,Z900 ABS,948
 Kawasaki,Japonesas,Deportivas,Z900 RS,948
 Kawasaki,Japonesas,Deportivas,Z900 SE,948
 Kawasaki,Japonesas,Deportivas,Z900RS CAFE ABS,948
-Suzuki,Japonesas,Scooter,Avenis 125,124
 Suzuki,Japonesas,Trabajo,AX4 (GD115),115
+Suzuki,Japonesas,Scooter,Avenis 125,124
 Suzuki,Japonesas,Scooter,Burgman 125,125
 Suzuki,Japonesas,Scooter,Burgman 400,400
 Suzuki,Japonesas,Crucero,C50 BOULEVARD,805
@@ -360,10 +370,6 @@ Suzuki,Japonesas,Doble Proposito,DR160,162
 Suzuki,Japonesas,Doble Proposito,DR160X,162
 Suzuki,Japonesas,Doble Proposito,DR650,644
 Suzuki,Japonesas,Street,EN125-2A,125
-Suzuki,Japonesas,Deportivas,Gixxer 150,155
-Suzuki,Japonesas,Deportivas,Gixxer 250 ABS,249
-Suzuki,Japonesas,Deportivas,Gixxer SF,155
-Suzuki,Japonesas,Deportivas,Gixxer SF 250,249
 Suzuki,Japonesas,Street,GN125F,125
 Suzuki,Japonesas,Deportivas,GSX-8R,776
 Suzuki,Japonesas,Deportivas,GSX-8S,776
@@ -373,13 +379,17 @@ Suzuki,Japonesas,Super Deportivas,GSX-R150,147
 Suzuki,Japonesas,Super Deportivas,GSX-R600,599
 Suzuki,Japonesas,Super Deportivas,GSX-R750,750
 Suzuki,Japonesas,Deportivas,GSX-S750 ABS,749
+Suzuki,Japonesas,Deportivas,Gixxer 150,155
+Suzuki,Japonesas,Deportivas,Gixxer 250 ABS,249
+Suzuki,Japonesas,Deportivas,Gixxer SF,155
+Suzuki,Japonesas,Deportivas,Gixxer SF 250,249
 Suzuki,Japonesas,Super Deportivas,HAYABUSA,1340
 Suzuki,Japonesas,Trabajo,HURACAN,124
 Suzuki,Japonesas,Deportivas,Intruder,
-Suzuki,Japonesas,Deportivas,Katana,999
 Suzuki,Japonesas,ATV,KINGQUAD 400,376
 Suzuki,Japonesas,ATV,KINGQUAD 500,493
 Suzuki,Japonesas,ATV,KINGQUAD 750,722
+Suzuki,Japonesas,Deportivas,Katana,999
 Suzuki,Japonesas,Crucero,M109R,1783
 Suzuki,Japonesas,Doble Proposito,V-STROM 1050DE,1037
 Suzuki,Japonesas,Doble Proposito,V-STROM 1050XT,1037
@@ -409,11 +419,12 @@ Vento,Otras marcas,Doble Proposito,Crossmax 330 Rally,
 Vento,Otras marcas,Doble Proposito,Crossmax Pro,
 Vento,Otras marcas,Deportivas,Cyclone 190,190
 Vento,Otras marcas,Deportivas,Cyclone 210,210
+Vento,Otras marcas,Doble Proposito,Dakar 250 S,250
 Vento,Otras marcas,Doble Proposito,Dakar 330,330
 Vento,Otras marcas,Trabajo,Eclipse 150,150
 Vento,Otras marcas,Deportivas,Falkon 250,250
-Vento,Otras marcas,ATV,Gladiator reptile 200,200
 Vento,Otras marcas,Doble Proposito,GTS-300,300
+Vento,Otras marcas,ATV,Gladiator reptile 200,200
 Vento,Otras marcas,Scooter,Hipster 170,
 Vento,Otras marcas,Scooter,Hotrod 150,150
 Vento,Otras marcas,Deportivas,Hyper 280,280
@@ -468,7 +479,6 @@ Vento,Otras marcas,ATV,Yuma 250,250
 Yamaha,Japonesas,Scooter,Alpha,113
 Yamaha,Japonesas,Trabajo,Crypton T110,110
 Yamaha,Japonesas,Trabajo,Crypton T115 FI,114
-Yamaha,Japonesas,Scooter,Fascino,125
 Yamaha,Japonesas,Street,FAZER,149
 Yamaha,Japonesas,Street,FZ V.3.0 (FZN150),149
 Yamaha,Japonesas,Street,FZ-X,149
@@ -476,6 +486,8 @@ Yamaha,Japonesas,Street,FZ25,249
 Yamaha,Japonesas,Street,FZ25 ABS,249
 Yamaha,Japonesas,Street,FZS FI 2.0 (FZN150D),149
 Yamaha,Japonesas,Street,FZS FI 4.0 (FZN150D-A),149
+Yamaha,Japonesas,Scooter,Fascino,125
+Yamaha,Japonesas,ATV,Grizzly 110,112
 Yamaha,Japonesas,ATV,Grizzly 350,348
 Yamaha,Japonesas,ATV,Grizzly 700,686
 Yamaha,Japonesas,ATV,KODIAK 450,421
